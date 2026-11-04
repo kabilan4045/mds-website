@@ -1,0 +1,1861 @@
+/* ==========================================================================
+   Manidhi Digital Solutions – brand overrides
+   Loaded on every page AFTER css/style.css. Do not edit style.css for
+   brand changes; add them here.
+
+   Palette (client-approved, exactly 4 colours):
+     --mds-plum   #200F23  darkest: footer, dark sections, dark buttons, headings
+     --mds-violet #3A0057  primary: links, icons on light, subtitles, nav hover
+     --mds-gold   #F9D402  accent: main CTA (with plum text), stars, icons on dark
+     --mds-white  #FFFFFF  backgrounds, text on plum/violet
+   Contrast rule: never gold text on white/light. Gold = background with plum
+   text, or text/icons on plum/violet.
+   ========================================================================== */
+
+:root {
+  --mds-plum: #200F23;
+  --mds-violet: #3A0057;
+  --mds-gold: #F9D402;
+  --mds-white: #FFFFFF;
+
+  /* derived tints of the palette */
+  --mds-tint-bg: #F7F2F9;
+  --mds-border: #E7DDEC;
+  --mds-body-text: #4D4354;
+  --mds-muted-on-dark: #CFC6D3;
+
+  /* template variable overrides */
+  --theme-color1: #3A0057;
+  --theme-color3: #3A0057;
+  --theme-color5: #3A0057;
+  --theme-color-yellow: #F9D402;
+  --theme-color4: #F9D402;
+  --review-color: #F9D402;
+  --theme-color-dark: #200F23;
+  --theme-color-dark-rgb: 32, 15, 35;
+  --theme-color-dark2: #200F23;
+  --theme-color-dark3: #200F23;
+  --theme-color-dark4: #200F23;
+  --black2-color: #200F23;
+  --black3-color: #200F23;
+  --black4-color: #200F23;
+  --gradient-1: linear-gradient(135deg, #3A0057 0%, #200F23 100%);
+  --gradient-2: linear-gradient(135deg, #3A0057 0%, #200F23 100%);
+  --gradient-3: linear-gradient(135deg, #3A0057 0%, #200F23 100%);
+  --text-color: #4D4354;
+  --text-color2: #4D4354;
+  --text-color3: #4D4354;
+  --text-color4: #4D4354;
+  --text-color-theme-color4: #200F23;
+  --gray-color2: #CFC6D3;
+
+  --heading-font-family: "Poppins", sans-serif;
+  --body-font-family: "Inter", sans-serif;
+  --manrope-font: "Inter", sans-serif;
+  --outfit-font: "Poppins", sans-serif;
+}
+
+/* --------------------------------------------------------------------------
+   Typography
+   -------------------------------------------------------------------------- */
+body {
+  font-family: var(--body-font-family);
+  color: var(--mds-body-text);
+}
+
+h1, h2, h3, h4, h5, h6,
+.ks-btn-black,
+.main-menu .navigation > li > a,
+.main-menu .navigation > li > ul > li > a,
+.mobile-menu .navigation li > a,
+.ks-section-title,
+.ks-section-subtitle,
+.ks-footer-widget-title {
+  font-family: var(--heading-font-family);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--mds-plum);
+}
+
+/* Poppins is wider than the template heading font: keep big headings from breaking awkwardly */
+.ks-section-title {
+  letter-spacing: -0.01em;
+}
+.ks-slider-title {
+  letter-spacing: -0.02em;
+}
+@media (min-width: 1400px) {
+  .ks-slider-title {
+    font-size: 84px;
+    line-height: 1.05;
+  }
+}
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+  .ks-slider-title {
+    font-size: 68px;
+    line-height: 1.08;
+  }
+}
+@media (max-width: 575.98px) {
+  .ks-slider-title {
+    font-size: 40px;
+    line-height: 1.12;
+  }
+  .ks-section-title {
+    font-size: 30px;
+    line-height: 1.2;
+  }
+}
+
+/* "// subtitle" marks */
+.ks-section-subtitle {
+  color: var(--mds-violet);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--mds-violet);
+  outline-offset: 2px;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--mds-violet) !important;
+}
+
+/* --------------------------------------------------------------------------
+   Preloader + scroll-to-top
+   -------------------------------------------------------------------------- */
+.preloader {
+  background-color: var(--mds-plum);
+}
+.preloader .loader {
+  border-color: rgba(255, 255, 255, 0.15);
+  border-top-color: var(--mds-gold);
+}
+.preloader .loader:before {
+  border-top-color: var(--mds-gold);
+}
+
+.scroll-top {
+  background: var(--mds-violet);
+  color: var(--mds-white);
+}
+.scroll-top:hover {
+  background: var(--mds-gold);
+  color: var(--mds-plum);
+}
+
+/* --------------------------------------------------------------------------
+   Buttons
+   ks-btn-black            -> plum background, white text
+   ks-btn-black.blue-bg    -> violet background, white text
+   ks-btn-black.yellow-bg  -> gold background, plum text (main CTA)
+   -------------------------------------------------------------------------- */
+.ks-btn-black {
+  background-color: var(--mds-plum);
+}
+.ks-btn-black span,
+.ks-btn-black i,
+.ks-btn-black svg {
+  color: var(--mds-white);
+}
+.ks-btn-black:hover {
+  background-color: var(--mds-violet);
+}
+.ks-btn-black:hover span,
+.ks-btn-black:hover svg {
+  color: var(--mds-white);
+}
+
+.ks-btn-black.blue-bg {
+  background-color: var(--mds-violet);
+}
+.ks-btn-black.blue-bg:hover {
+  background-color: var(--mds-plum);
+}
+
+.ks-btn-black.yellow-bg {
+  background-color: var(--mds-gold);
+}
+.ks-btn-black.yellow-bg span,
+.ks-btn-black.yellow-bg i,
+.ks-btn-black.yellow-bg svg {
+  color: var(--mds-plum);
+}
+.ks-btn-black.yellow-bg:hover {
+  background-color: var(--mds-violet);
+}
+.ks-btn-black.yellow-bg:hover span,
+.ks-btn-black.yellow-bg:hover svg {
+  color: var(--mds-white);
+}
+
+/* Header CTA: longer label than the template's "Get In Touch" */
+.mds-header-cta {
+  white-space: nowrap;
+}
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+  .main-header .outer-box .mds-header-cta {
+    padding: 18px 22px;
+    font-size: 13px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Header + navigation
+   -------------------------------------------------------------------------- */
+.main-header .main-menu .navigation > li > a {
+  color: var(--mds-plum);
+}
+.main-header .main-menu .navigation > li:hover > a,
+.main-header .main-menu .navigation > li.current > a,
+.main-header .sticky-header .main-menu .navigation > li:hover > a,
+.main-header .sticky-header .main-menu .navigation > li.current > a {
+  color: var(--mds-violet);
+}
+.main-header .main-menu .navigation > li > ul > li > a {
+  color: var(--mds-plum);
+}
+.main-header .main-menu .navigation > li > ul > li:hover > a {
+  color: var(--mds-violet);
+}
+
+/* The template ran a cart + search icon before the CTA; spacing without them */
+.main-header .outer-box .info-box {
+  display: flex;
+  align-items: center;
+}
+
+/* Mobile / off-canvas panel */
+.mobile-menu .navigation li.current > a,
+.mobile-menu .navigation li:hover > a {
+  color: var(--mds-violet);
+}
+.mobile-menu .contact-info-box {
+  color: var(--mds-body-text);
+}
+.mobile-menu .contact-info-box .icon {
+  color: var(--mds-violet);
+}
+.mobile-menu .contact-info-box .title {
+  color: var(--mds-plum);
+}
+.mobile-menu .contact-info-box a {
+  display: block;
+  color: var(--mds-body-text);
+  word-break: break-word;
+}
+.mobile-menu .contact-info-box a:hover {
+  color: var(--mds-violet);
+}
+.mobile-menu .contact-info-box .mds-wa-link {
+  font-weight: 600;
+  color: var(--mds-violet);
+}
+.mobile-menu .social-links li a {
+  color: var(--mds-violet);
+}
+.mobile-menu .social-links li a:hover {
+  background-color: var(--mds-violet);
+  color: var(--mds-white);
+}
+
+/* --------------------------------------------------------------------------
+   Footer (plum)
+   -------------------------------------------------------------------------- */
+.mds-footer .ks-footer-area,
+.mds-footer .black-bg {
+  background: var(--mds-plum);
+}
+.mds-footer p,
+.mds-footer .mds-footer-contact,
+.mds-footer .mds-footer-contact a,
+.mds-footer .ks-footer-widget-menu ul li a {
+  color: var(--mds-muted-on-dark);
+}
+.mds-footer .ks-footer-widget-title {
+  color: var(--mds-white);
+}
+.mds-footer .ks-footer-widget-menu ul li a:hover,
+.mds-footer .mds-footer-contact a:hover {
+  color: var(--mds-gold);
+}
+.mds-footer-about p {
+  line-height: 1.7;
+}
+.mds-footer .ks-footer-widget-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.mds-footer .ks-footer-widget-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 0;
+  color: var(--mds-white);
+}
+.mds-footer .ks-footer-widget-social a:hover {
+  background-color: var(--mds-gold);
+  border-color: var(--mds-gold);
+  color: var(--mds-plum);
+}
+.mds-footer-contact {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.mds-footer-contact li {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin-bottom: 14px;
+  line-height: 1.6;
+}
+.mds-footer-contact li i {
+  color: var(--mds-gold);
+  width: 16px;
+  flex: 0 0 16px;
+  margin-top: 5px;
+  text-align: center;
+}
+.mds-footer-contact a {
+  word-break: break-word;
+}
+.mds-footer .ks-copyright-area {
+  background: var(--mds-violet);
+}
+.mds-footer .ks-copyright-text p,
+.mds-footer .ks-copyright-navbar ul li a {
+  color: var(--mds-white);
+}
+.mds-footer .ks-copyright-navbar ul li a:hover {
+  color: var(--mds-gold);
+}
+
+/* --------------------------------------------------------------------------
+   Floating WhatsApp button (WhatsApp green is the one non-palette colour,
+   kept because it is the platform's recognisable brand colour)
+   -------------------------------------------------------------------------- */
+.mds-whatsapp-float {
+  position: fixed;
+  left: 24px;
+  bottom: 24px;
+  z-index: 998;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #25D366;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  box-shadow: 0 6px 18px rgba(32, 15, 35, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.mds-whatsapp-float:hover,
+.mds-whatsapp-float:focus-visible {
+  color: #FFFFFF;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(32, 15, 35, 0.3);
+}
+@media (max-width: 767.98px) {
+  .mds-whatsapp-float {
+    left: 14px;
+    bottom: 14px;
+    width: 48px;
+    height: 48px;
+    font-size: 26px;
+  }
+}
+body.mobile-menu-visible .mds-whatsapp-float {
+  display: none;
+}
+/* keep the last line of the page clear of the floating buttons on phones */
+@media (max-width: 767.98px) {
+  .mds-footer .ks-footer-area {
+    padding-bottom: 80px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Form status messages (js/mds-forms.js)
+   -------------------------------------------------------------------------- */
+.mds-form-status {
+  margin-top: 16px;
+  padding: 14px 18px;
+  border-radius: 10px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+.mds-form-status[hidden] {
+  display: none;
+}
+.mds-form-status.is-success {
+  background: var(--mds-tint-bg);
+  border: 1px solid var(--mds-border);
+  border-left: 4px solid var(--mds-violet);
+  color: var(--mds-plum);
+}
+.mds-form-status.is-error {
+  background: var(--mds-plum);
+  color: var(--mds-white);
+}
+.mds-form-status.is-error a {
+  color: var(--mds-gold);
+  text-decoration: underline;
+}
+.mds-form .mds-honeypot {
+  position: absolute !important;
+  left: -9999px !important;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+/* --------------------------------------------------------------------------
+   Inner-page header sits on the dark page-title banner: light nav links.
+   (page-404 has no banner, so its header carries .mds-header-on-light.)
+   The sticky header has a white background and keeps plum links.
+   -------------------------------------------------------------------------- */
+.header-style-eight.inner-page:not(.mds-header-on-light) > .container .main-menu .navigation > li > a {
+  color: var(--mds-white);
+}
+.header-style-eight.inner-page:not(.mds-header-on-light) > .container .main-menu .navigation > li:hover > a,
+.header-style-eight.inner-page:not(.mds-header-on-light) > .container .main-menu .navigation > li.current > a {
+  color: var(--mds-gold);
+}
+.header-style-eight.inner-page:not(.mds-header-on-light) > .container .main-menu .navigation > li.dropdown .dropdown-btn,
+.header-style-eight.inner-page:not(.mds-header-on-light) > .container .main-menu .navigation > li.dropdown > a:after {
+  color: var(--mds-white);
+}
+.header-style-eight.mds-header-on-light .outer-box .mobile-nav-toggler span {
+  background-color: var(--mds-plum);
+}
+.header-style-eight.mds-header-on-light > .container .main-menu .navigation .dropdown .dropdown-btn {
+  color: var(--mds-plum);
+}
+
+/* --------------------------------------------------------------------------
+   Section subtitles: violet on light, white text + gold "//" on dark
+   -------------------------------------------------------------------------- */
+.ks-section-subtitle i {
+  color: var(--mds-violet) !important;
+}
+
+/* --------------------------------------------------------------------------
+   Dark sections. The template's grey --text-color was readable on dark;
+   the darker brand body text is not, so dark contexts get the muted tint.
+   -------------------------------------------------------------------------- */
+.page-title,
+.ks-service-area,
+.ks-text-slide-area,
+.ks-choose-list-box,
+.ks-choose-2-area,
+.ks-funfact-item,
+.ks-contact-area.black-bg,
+.ks-cta-area,
+.mds-footer {
+  --text-color: #CFC6D3;
+  --text-color2: #CFC6D3;
+  --text-color3: #CFC6D3;
+  --text-color4: #CFC6D3;
+}
+.ks-service-area p,
+.ks-service-area li,
+.ks-service-list-box ul li,
+.ks-choose-list-box ul li,
+.ks-choose-2-area p,
+.ks-funfact-item span:not(.ks-funfact-icon),
+.ks-funfact-item p,
+.ks-contact-area.black-bg p {
+  color: var(--mds-muted-on-dark);
+}
+.ks-service-area .ks-section-subtitle,
+.ks-choose-2-area .ks-section-subtitle,
+.ks-contact-area.black-bg .ks-section-subtitle,
+.ks-funfact-area .ks-section-subtitle,
+.ks-choose-area .ks-section-subtitle {
+  color: var(--mds-white);
+}
+.ks-service-area .ks-section-subtitle i,
+.ks-choose-2-area .ks-section-subtitle i,
+.ks-contact-area.black-bg .ks-section-subtitle i,
+.ks-funfact-area .ks-section-subtitle i,
+.ks-choose-area .ks-section-subtitle i {
+  color: var(--mds-gold) !important;
+}
+.ks-service-area .ks-service-icon span {
+  color: var(--mds-gold);
+  border-color: rgba(255, 255, 255, 0.35);
+}
+.ks-service-area .ks-service-item:hover .ks-service-icon span {
+  color: var(--mds-plum);
+  background-color: var(--mds-gold);
+  border-color: var(--mds-gold);
+}
+.ks-service-area .ks-service-item a,
+.ks-service-area .ks-service-btn a {
+  color: var(--mds-white);
+}
+.ks-service-area .ks-service-item a:hover {
+  color: var(--mds-gold);
+}
+.page-title .bread-crumb li,
+.page-title .bread-crumb li a {
+  color: var(--mds-white);
+}
+.page-title .bread-crumb li a:hover {
+  color: var(--mds-gold);
+}
+
+/* ==========================================================================
+   TASK 2 – page content components
+   ========================================================================== */
+
+/* ---------- Home hero (premium, minimal) ---------- */
+.mds-hero-slide .row {
+  min-height: 560px;
+}
+.mds-hero-left {
+  padding: 40px 0 60px;
+}
+.mds-hero-left .ks-slider-subtitle span {
+  padding-left: 18px;
+  letter-spacing: 0.04em;
+}
+.mds-hero-left .ks-slider-title {
+  margin-bottom: 22px;
+}
+.mds-hero-text {
+  max-width: 540px;
+  font-size: 18px;
+  line-height: 1.65;
+  color: var(--mds-plum);
+  margin-bottom: 34px;
+}
+.mds-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px 28px;
+}
+.mds-wa-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--heading-font-family);
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--mds-plum);
+  border-bottom: 2px solid currentColor;
+  padding-bottom: 2px;
+}
+.mds-wa-btn i {
+  font-size: 20px;
+}
+.mds-wa-btn:hover {
+  color: var(--mds-violet);
+}
+.mds-hero-right {
+  justify-content: flex-end;
+}
+.mds-hero-right .ks-slider-thumb img {
+  max-height: 520px;
+  width: auto;
+}
+.mds-hero-bar {
+  margin: 0;
+  font-weight: 500;
+  color: var(--mds-plum);
+}
+.mds-hero-bar i {
+  color: var(--mds-violet);
+  margin-right: 8px;
+}
+@media (max-width: 991.98px) {
+  .mds-hero-slide .row {
+    min-height: 0;
+  }
+  .mds-hero-left {
+    padding: 20px 0 40px;
+  }
+  .mds-hero-text {
+    font-size: 16px;
+  }
+}
+
+/* ---------- Section headings that were h4/h5 in the template ---------- */
+h3.ks-choose-list-title {
+  font-size: 22px;
+}
+.mds-badge-text {
+  font-family: var(--heading-font-family);
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 1.2;
+  color: var(--mds-plum);
+  margin: 0;
+}
+
+/* ---------- Industries marquee link ---------- */
+.mds-marquee-link {
+  position: relative;
+  z-index: 2;
+  margin-top: 30px;
+}
+.mds-marquee-link a {
+  font-family: var(--heading-font-family);
+  font-weight: 600;
+  color: var(--mds-white);
+  border-bottom: 2px solid var(--mds-gold);
+  padding-bottom: 3px;
+}
+.mds-marquee-link a:hover {
+  color: var(--mds-gold);
+}
+
+/* ---------- Stats (funfact) ---------- */
+.mds-funfact-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.mds-funfact-icon i {
+  font-size: 30px;
+  color: var(--mds-gold);
+}
+.ks-funfact-number .mds-stat-prefix,
+.ks-funfact-number .mds-stat-suffix {
+  font-style: normal;
+}
+.ks-funfact-item > span {
+  text-align: right;
+  max-width: 55%;
+}
+
+/* ---------- Contact section + forms ---------- */
+.mds-contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+}
+.mds-contact-list li {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  margin-bottom: 14px;
+  color: var(--mds-muted-on-dark);
+}
+.mds-contact-list i {
+  color: var(--mds-gold);
+  width: 18px;
+  margin-top: 5px;
+  text-align: center;
+}
+.mds-contact-list a {
+  color: var(--mds-white);
+  font-weight: 500;
+}
+.mds-form-title {
+  font-size: 24px;
+  margin-bottom: 24px;
+  position: relative;
+  z-index: 1;
+}
+.mds-form select,
+.mds-select-box select {
+  width: 100%;
+  height: 56px;
+  border-radius: 30px;
+  border: 1px solid transparent;
+  background-color: #F4F4F4;
+  padding: 0 44px 0 25px;
+  font-size: 15px;
+  color: var(--mds-body-text);
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%233A0057' stroke-width='2' fill='none'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 22px center;
+}
+.mds-form .ks-contact-input-box input,
+.mds-form .ks-contact-textarea-box textarea {
+  color: var(--mds-plum);
+}
+.mds-form input:user-invalid,
+.mds-form select:user-invalid,
+.mds-form textarea:user-invalid {
+  border-color: #B3261E !important;
+}
+.mds-consent {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--mds-body-text);
+}
+.mds-consent input {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  margin-top: 2px;
+  accent-color: var(--mds-violet);
+}
+.mds-consent a {
+  color: var(--mds-violet);
+  text-decoration: underline;
+}
+.ks-funfact-item .ks-funfact-number {
+  color: var(--mds-white);
+}
+.ks-service-area h3.ks-service-title {
+  font-size: 24px;
+  line-height: 1.25;
+}
+.ks-about-content b {
+  font-size: 19px;
+  line-height: 1.6;
+  font-weight: 500;
+  color: var(--mds-plum);
+}
+h3.ks-choose-title {
+  font-size: 18px;
+  line-height: 1.3;
+}
+h3.ks-project-title {
+  line-height: 1.15;
+}
+.ks-project-content p {
+  max-width: 480px;
+}
+
+/* ---------- Generic sections & typography ---------- */
+.mds-section--tint {
+  background: var(--mds-tint-bg);
+}
+.mds-section--dark {
+  background: var(--mds-plum);
+  color: var(--mds-muted-on-dark);
+  --text-color: #CFC6D3;
+}
+.mds-section--dark p {
+  color: var(--mds-muted-on-dark);
+}
+.mds-section--dark .ks-section-subtitle i {
+  color: var(--mds-gold) !important;
+}
+.mds-lead {
+  font-size: 19px;
+  line-height: 1.7;
+  color: var(--mds-plum);
+}
+.mds-small {
+  font-size: 14px;
+  color: var(--mds-body-text);
+}
+.mds-text-link {
+  font-family: var(--heading-font-family);
+  font-weight: 600;
+  color: var(--mds-violet);
+  border-bottom: 2px solid transparent;
+}
+.mds-text-link:hover {
+  color: var(--mds-violet);
+  border-bottom-color: var(--mds-violet);
+}
+.mds-note {
+  background: var(--mds-tint-bg);
+  border-left: 4px solid var(--mds-violet);
+  padding: 12px 16px;
+  border-radius: 8px;
+  color: var(--mds-plum);
+  font-size: 15px;
+}
+.mds-note i {
+  color: var(--mds-violet);
+  margin-right: 6px;
+}
+
+/* ---------- Cards ---------- */
+.mds-card {
+  display: block;
+  background: var(--mds-white);
+  border: 1px solid var(--mds-border);
+  border-radius: 20px;
+  padding: 32px 28px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.mds-card h2,
+.mds-card h3 {
+  font-size: 22px;
+  line-height: 1.3;
+  margin-bottom: 12px;
+}
+.mds-card p {
+  margin-bottom: 16px;
+  color: var(--mds-body-text);
+}
+.mds-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  border-radius: 16px;
+  background: var(--mds-tint-bg);
+  color: var(--mds-violet);
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+.mds-card__eyebrow {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--mds-violet);
+  margin-bottom: 6px;
+}
+.mds-card--link:hover {
+  transform: translateY(-4px);
+  border-color: var(--mds-violet);
+  box-shadow: 0 14px 30px rgba(32, 15, 35, 0.08);
+}
+
+/* ---------- Services overview: phase blocks ---------- */
+.mds-phase-block {
+  border: 1px solid var(--mds-border);
+  border-radius: 24px;
+  padding: 40px;
+  margin-bottom: 30px;
+  background: var(--mds-white);
+}
+.mds-phase-head {
+  position: relative;
+  padding-right: 20px;
+  margin-bottom: 20px;
+}
+.mds-phase-num {
+  display: inline-block;
+  font-family: var(--heading-font-family);
+  font-weight: 700;
+  font-size: 14px;
+  background: var(--mds-plum);
+  color: var(--mds-gold);
+  border-radius: 30px;
+  padding: 4px 14px;
+  margin-bottom: 16px;
+}
+.mds-phase-icon {
+  display: block;
+  font-size: 34px;
+  color: var(--mds-violet);
+  margin-bottom: 14px;
+}
+.mds-phase-head h2 {
+  font-size: 28px;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+.mds-phase-service {
+  border-top: 1px solid var(--mds-border);
+  padding: 18px 0 8px;
+}
+.mds-phase-service h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+.mds-phase-service p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+@media (max-width: 767.98px) {
+  .mds-phase-block {
+    padding: 26px 20px;
+  }
+}
+
+/* ---------- Steps with Font Awesome icons ---------- */
+.mds-steps .ks-step-icon {
+  background-color: var(--mds-violet);
+}
+.mds-steps .ks-step-icon > i {
+  font-size: 40px;
+  color: var(--mds-white);
+  line-height: inherit;
+}
+.mds-steps .ks-step-number {
+  background: var(--mds-gold);
+  color: var(--mds-plum);
+}
+.mds-step-item .ks-step-title {
+  font-size: 20px;
+  line-height: 1.3;
+  margin-bottom: 10px;
+}
+.mds-step-item p {
+  max-width: 280px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ---------- Service detail pages ---------- */
+.services-details.mds-service-page {
+  padding: 90px 0 90px;
+}
+@media (max-width: 767.98px) {
+  .services-details.mds-service-page {
+    padding: 60px 0 60px;
+  }
+}
+.mds-service-page .services-details__content h2 {
+  font-size: 30px;
+  line-height: 1.25;
+  margin: 0 0 16px;
+}
+.mds-service-page .services-details__content h3 {
+  font-size: 21px;
+  margin: 24px 0 12px;
+}
+.mds-service-page .nr-list .title {
+  font-size: 19px;
+  margin: 0 0 12px;
+}
+.mds-detail-block {
+  margin-bottom: 46px;
+}
+.mds-detail-image img {
+  width: 100%;
+  border-radius: 20px;
+}
+.mds-bullets {
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+.mds-bullets li {
+  list-style: disc;
+  margin-bottom: 10px;
+  line-height: 1.65;
+}
+.mds-bullets li::marker {
+  color: var(--mds-violet);
+}
+.mds-check-list li {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+.mds-check-list li i {
+  color: var(--mds-violet);
+  margin-top: 5px;
+}
+.mds-highlight-box {
+  background: var(--mds-tint-bg);
+  border: 1px solid var(--mds-border);
+  border-radius: 20px;
+  padding: 30px;
+}
+.mds-service-page .services-details__content a:not(.ks-btn-black):not(.mds-wa-btn):not(.mds-core-link) {
+  color: var(--mds-violet);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.mds-core-callout {
+  margin: 10px 0 40px;
+}
+.mds-core-callout__label {
+  font-family: var(--heading-font-family);
+  font-weight: 600;
+  color: var(--mds-plum);
+  margin-bottom: 12px;
+}
+.mds-core-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+.mds-core-link {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 20px;
+  border-radius: 16px;
+  background: var(--mds-plum);
+  color: var(--mds-white);
+}
+.mds-core-link > i:first-child {
+  font-size: 26px;
+  color: var(--mds-gold);
+}
+.mds-core-link strong {
+  display: block;
+  font-family: var(--heading-font-family);
+}
+.mds-core-link small {
+  display: block;
+  color: var(--mds-muted-on-dark);
+  font-size: 13px;
+  line-height: 1.4;
+}
+.mds-core-link__arrow {
+  margin-left: auto;
+  color: var(--mds-gold);
+}
+.mds-core-link:hover {
+  background: var(--mds-violet);
+  color: var(--mds-white);
+}
+.mds-inline-cta {
+  background: var(--mds-plum);
+  border-radius: 24px;
+  padding: 40px;
+  margin-top: 20px;
+}
+.mds-service-page .mds-inline-cta h2 {
+  color: var(--mds-white);
+  font-size: 28px;
+}
+.mds-inline-cta p {
+  color: var(--mds-muted-on-dark);
+  margin-bottom: 26px;
+}
+.mds-wa-btn--light {
+  color: var(--mds-white);
+}
+.mds-wa-btn--light:hover {
+  color: var(--mds-gold);
+}
+@media (max-width: 575.98px) {
+  .mds-inline-cta,
+  .mds-highlight-box {
+    padding: 26px 20px;
+  }
+}
+
+/* Sidebar */
+.mds-service-sidebar .sidebar-service-list .title {
+  font-size: 22px;
+  line-height: 1.3;
+  margin-bottom: 18px;
+}
+.mds-service-sidebar .sidebar-service-list ul li.current a,
+.mds-service-sidebar .sidebar-service-list ul li a:hover {
+  color: var(--mds-white);
+  background-color: var(--mds-violet);
+}
+.mds-sidebar-contact .address li {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  word-break: break-word;
+}
+.mds-sidebar-contact .address li i {
+  color: var(--mds-violet);
+  margin-top: 6px;
+}
+
+/* ---------- About page ---------- */
+.mds-founder-photo {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  max-width: 420px;
+  margin: 0 auto;
+  border-radius: 28px;
+  background: linear-gradient(145deg, var(--mds-violet) 0%, var(--mds-plum) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.mds-founder-initials {
+  font-family: var(--heading-font-family);
+  font-weight: 700;
+  font-size: 120px;
+  letter-spacing: 0.04em;
+  color: var(--mds-gold);
+}
+.mds-founder-photo__note {
+  position: absolute;
+  bottom: 22px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--mds-muted-on-dark);
+}
+.mds-founder-role {
+  font-family: var(--heading-font-family);
+  font-weight: 600;
+  color: var(--mds-violet);
+  margin: 8px 0 18px;
+}
+.mds-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 0;
+  margin: 20px 0 26px;
+  list-style: none;
+}
+.mds-tags li {
+  background: var(--mds-white);
+  border: 1px solid var(--mds-border);
+  border-radius: 30px;
+  padding: 6px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--mds-plum);
+}
+.mds-quote {
+  margin: 0;
+  padding: 26px 28px;
+  border-left: 5px solid var(--mds-gold);
+  background: var(--mds-plum);
+  border-radius: 0 20px 20px 0;
+}
+.mds-quote p {
+  font-size: 19px;
+  line-height: 1.6;
+  color: var(--mds-white);
+  margin-bottom: 10px;
+}
+.mds-quote footer {
+  color: var(--mds-gold);
+  font-weight: 600;
+}
+.mds-why-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.mds-why-list li {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 18px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 18px;
+  color: var(--mds-white);
+}
+.mds-why-list li i {
+  color: var(--mds-gold);
+  margin-top: 5px;
+}
+.mds-award {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 26px 28px;
+  border-radius: 20px;
+  background: var(--mds-plum);
+}
+.mds-award i {
+  font-size: 34px;
+  color: var(--mds-gold);
+}
+.mds-award h3 {
+  margin: 0;
+  font-size: 20px;
+  color: var(--mds-white);
+}
+.mds-event-card {
+  margin: 0;
+  height: 100%;
+  border: 1px solid var(--mds-border);
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--mds-white);
+}
+.mds-event-card img {
+  width: 100%;
+  aspect-ratio: 10 / 7;
+  object-fit: cover;
+}
+.mds-event-card figcaption {
+  padding: 18px 20px;
+  font-weight: 500;
+  color: var(--mds-plum);
+  line-height: 1.5;
+}
+
+/* ---------- Industries ---------- */
+.mds-industry-card h2 {
+  font-size: 21px;
+}
+.mds-industry-services {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.mds-industry-services a {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 30px;
+  background: var(--mds-tint-bg);
+  color: var(--mds-violet);
+}
+.mds-industry-services a:hover {
+  background: var(--mds-violet);
+  color: var(--mds-white);
+}
+
+/* CTA band title is an h2 now */
+.ks-cta-title {
+  color: var(--mds-white);
+}
+
+/* Sidebar lists: tint background, room for the arrow, wrap long names */
+.mds-service-sidebar .sidebar-service-list {
+  background-color: var(--mds-tint-bg);
+  padding: 32px 28px;
+  border-radius: 20px;
+}
+.mds-service-sidebar .sidebar-service-list li a {
+  font-size: 16px;
+  line-height: 1.4;
+  padding: 11px 68px 11px 14px;
+  color: var(--mds-plum);
+}
+.mds-service-sidebar .sidebar-service-list li.current a i,
+.mds-service-sidebar .sidebar-service-list li a:hover i {
+  background-color: var(--mds-gold);
+  color: var(--mds-plum);
+}
+.mds-service-sidebar .contact-widget .address li a {
+  padding: 0;
+  background: none;
+  color: var(--mds-plum);
+  font-size: 15px;
+}
+.mds-service-sidebar .contact-widget .address li a:hover {
+  background: none;
+  color: var(--mds-violet);
+}
+
+/* FAQ questions: keep sentence case */
+.accordion-box .block .acc-btn {
+  text-transform: none;
+  line-height: 1.4;
+}
+
+/* ==========================================================================
+   TASK 3 – contact, quote, FAQ, careers, blog, legal, team, case studies
+   ========================================================================== */
+
+/* Images with width/height attributes keep their aspect ratio */
+/* (zero specificity, so template class rules still win; attributes then only reserve the aspect ratio) */
+:where(img[width][height]) {
+  width: auto;
+  height: auto;
+}
+
+/* Banner subtitle */
+.mds-banner-sub {
+  color: var(--mds-gold);
+  font-family: var(--heading-font-family);
+  font-weight: 500;
+  font-size: 20px;
+  margin: 8px 0 14px;
+}
+
+/* ---------- Full enquiry form ---------- */
+.mds-form-card {
+  background: var(--mds-white);
+  border: 1px solid var(--mds-border);
+  border-radius: 24px;
+  padding: 40px;
+}
+@media (max-width: 575.98px) {
+  .mds-form-card {
+    padding: 24px 18px;
+  }
+}
+.mds-field label {
+  display: block;
+  font-family: var(--heading-font-family);
+  font-weight: 500;
+  font-size: 15px;
+  color: var(--mds-plum);
+  margin-bottom: 6px;
+}
+.mds-req {
+  color: #B3261E;
+}
+.mds-field input,
+.mds-field select,
+.mds-field textarea {
+  width: 100%;
+  border: 1px solid var(--mds-border);
+  border-radius: 12px;
+  background-color: var(--mds-white);
+  padding: 12px 16px;
+  font-size: 15px;
+  color: var(--mds-plum);
+  height: auto;
+  line-height: 1.5;
+}
+.mds-field select {
+  height: 50px;
+  border-radius: 12px;
+  padding-left: 16px;
+  background-color: var(--mds-white);
+}
+.mds-field input:focus,
+.mds-field select:focus,
+.mds-field textarea:focus {
+  outline: none;
+  border-color: var(--mds-violet);
+  box-shadow: 0 0 0 3px rgba(58, 0, 87, 0.15);
+}
+.mds-selected-package {
+  background: var(--mds-plum);
+  color: var(--mds-gold);
+  border-radius: 12px;
+  padding: 10px 16px;
+  font-weight: 600;
+}
+
+/* ---------- Contact ---------- */
+.mds-info-card h2 {
+  font-size: 20px;
+}
+.mds-info-card p {
+  word-break: break-word;
+}
+.mds-info-card a {
+  color: var(--mds-violet);
+  font-weight: 500;
+}
+.mds-map .map {
+  display: block;
+  height: 450px;
+  border: 0;
+}
+@media (max-width: 767.98px) {
+  .mds-map .map {
+    height: 320px;
+  }
+}
+
+/* ---------- Quote packages ---------- */
+.mds-package {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: var(--mds-white);
+  border: 1px solid var(--mds-border);
+  border-radius: 24px;
+  padding: 36px 30px;
+}
+.mds-package h2 {
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+.mds-package__icon {
+  font-size: 36px;
+  color: var(--mds-violet);
+  margin-bottom: 18px;
+}
+.mds-package__billing {
+  font-size: 15px;
+  color: var(--mds-plum);
+  background: var(--mds-tint-bg);
+  border-radius: 10px;
+  padding: 8px 12px;
+}
+.mds-package__best {
+  font-size: 15px;
+  margin-bottom: 26px;
+}
+.mds-package__btn {
+  margin-top: auto;
+  align-self: flex-start;
+}
+.mds-package--highlight {
+  background: var(--mds-plum);
+  border-color: var(--mds-plum);
+  box-shadow: 0 18px 40px rgba(32, 15, 35, 0.18);
+}
+.mds-package--highlight h2,
+.mds-package--highlight p,
+.mds-package--highlight strong {
+  color: var(--mds-white);
+}
+.mds-package--highlight .mds-package__icon {
+  color: var(--mds-gold);
+}
+.mds-package--highlight .mds-package__billing {
+  background: rgba(255, 255, 255, 0.08);
+}
+.mds-package__badge {
+  position: absolute;
+  top: -14px;
+  left: 30px;
+  background: var(--mds-gold);
+  color: var(--mds-plum);
+  font-family: var(--heading-font-family);
+  font-weight: 600;
+  font-size: 13px;
+  padding: 4px 14px;
+  border-radius: 30px;
+}
+
+/* ---------- FAQ groups ---------- */
+.mds-faq-group + .mds-faq-group {
+  margin-top: 50px;
+}
+.mds-faq-group__title {
+  font-size: 28px;
+  margin-bottom: 22px;
+}
+.mds-faq-group .acc-content a {
+  color: var(--mds-violet);
+  text-decoration: underline;
+}
+
+/* ---------- Careers ---------- */
+.mds-light-link {
+  color: var(--mds-gold);
+  text-decoration: underline;
+  word-break: break-word;
+}
+.mds-light-link:hover {
+  color: var(--mds-white);
+}
+.mds-inline-cta h2 {
+  color: var(--mds-white);
+  font-size: 28px;
+}
+.mds-card--muted {
+  background: var(--mds-tint-bg);
+}
+
+/* ---------- Blog cards ---------- */
+.mds-blog-card {
+  height: 100%;
+  background: var(--mds-white);
+  border: 1px solid var(--mds-border);
+  border-radius: 24px;
+  overflow: hidden;
+  text-align: left;
+}
+.mds-blog-card .ks-blog-thumb img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+.mds-blog-card .ks-blog-content {
+  padding: 26px 26px 30px;
+}
+.mds-blog-card .ks-blog-title {
+  font-size: 20px;
+  line-height: 1.35;
+  margin: 8px 0 12px;
+}
+.mds-blog-cat {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--mds-violet);
+}
+.mds-blog-excerpt {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+.mds-home-blog {
+  padding: 120px 0;
+}
+
+/* ---------- Article ---------- */
+.mds-article .blog-details__img img {
+  width: 100%;
+  border-radius: 20px;
+}
+.mds-article .blog-details__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin: 24px 0;
+  color: var(--mds-body-text);
+}
+.mds-article .blog-details__meta i {
+  color: var(--mds-violet);
+  margin-right: 6px;
+}
+.mds-article-body {
+  font-size: 17px;
+  line-height: 1.8;
+}
+.mds-article-body p {
+  margin-bottom: 18px;
+}
+.mds-article-body h2 {
+  font-size: 28px;
+  line-height: 1.3;
+  margin: 40px 0 14px;
+}
+.mds-article-body h3 {
+  font-size: 21px;
+  margin: 28px 0 10px;
+}
+.mds-article-body ul {
+  padding-left: 22px;
+  margin-bottom: 20px;
+}
+.mds-article-body ul li {
+  list-style: disc;
+  margin-bottom: 8px;
+}
+.mds-article-body ul li::marker {
+  color: var(--mds-violet);
+}
+.mds-article-body a {
+  color: var(--mds-violet);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.mds-article-body .ks-btn-black,
+.mds-article-body .mds-wa-btn {
+  text-decoration: none;
+}
+.mds-takeaways {
+  background: var(--mds-tint-bg);
+  border: 1px solid var(--mds-border);
+  border-left: 5px solid var(--mds-violet);
+  border-radius: 16px;
+  padding: 26px 30px;
+  margin: 40px 0;
+}
+.mds-takeaways h2 {
+  margin-top: 0;
+  font-size: 24px;
+}
+.mds-takeaways ul {
+  margin-bottom: 0;
+}
+.mds-share {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 40px;
+}
+.mds-share__label {
+  font-family: var(--heading-font-family);
+  font-weight: 600;
+  color: var(--mds-plum);
+}
+.mds-share .blog-details__social-list a {
+  background: var(--mds-tint-bg);
+  color: var(--mds-violet);
+}
+.mds-share .blog-details__social-list a:hover {
+  background: var(--mds-violet);
+  color: var(--mds-white);
+}
+.mds-article-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 30px;
+}
+.mds-article-nav a {
+  display: block;
+  font-family: var(--heading-font-family);
+  font-weight: 600;
+  color: var(--mds-plum);
+}
+.mds-article-nav a:hover {
+  color: var(--mds-violet);
+}
+.mds-nav-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--mds-violet);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.mds-article-nav .next {
+  text-align: right;
+  margin-left: auto;
+}
+.mds-article-sidebar .sidebar__title {
+  font-size: 22px;
+}
+.mds-article-sidebar .sidebar__single {
+  background: var(--mds-tint-bg);
+  border-radius: 20px;
+}
+.mds-topic-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.mds-topic-list li {
+  background: var(--mds-white);
+  border: 1px solid var(--mds-border);
+  border-radius: 30px;
+  padding: 5px 12px;
+  font-size: 14px;
+  color: var(--mds-plum);
+}
+.mds-article-sidebar .mds-sidebar-cta {
+  background: var(--mds-plum);
+}
+.mds-article-sidebar .mds-sidebar-cta .sidebar__title,
+.mds-article-sidebar .mds-sidebar-cta p {
+  color: var(--mds-white);
+}
+.mds-article-sidebar .mds-sidebar-cta p {
+  color: var(--mds-muted-on-dark);
+}
+
+/* ---------- Legal ---------- */
+.mds-legal__updated {
+  font-weight: 600;
+  color: var(--mds-violet);
+}
+.mds-legal__toc {
+  background: var(--mds-tint-bg);
+  border-radius: 16px;
+  padding: 24px 28px;
+  margin: 30px 0 40px;
+}
+.mds-legal__toc h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+.mds-legal__toc ol {
+  margin: 0;
+  padding-left: 20px;
+}
+.mds-legal__toc li {
+  list-style: decimal;
+  margin-bottom: 4px;
+}
+.mds-legal__toc a,
+.mds-legal__section a {
+  color: var(--mds-violet);
+  text-decoration: underline;
+}
+.mds-legal__section {
+  margin-bottom: 36px;
+  scroll-margin-top: 110px;
+}
+.mds-legal__section h2 {
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+.mds-legal__section ul {
+  padding-left: 22px;
+  margin-bottom: 16px;
+}
+.mds-legal__section ul li {
+  list-style: disc;
+  margin-bottom: 6px;
+}
+
+/* ---------- 404 ---------- */
+.mds-404__code {
+  font-family: var(--heading-font-family);
+  font-weight: 700;
+  font-size: 140px;
+  line-height: 1;
+  color: var(--mds-violet);
+  margin-bottom: 10px;
+}
+.mds-404__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 30px;
+}
+@media (max-width: 575.98px) {
+  .mds-404__code {
+    font-size: 96px;
+  }
+}
+
+/* ---------- Team (hidden page) ---------- */
+.mds-team-card {
+  background: var(--mds-white);
+  border: 1px solid var(--mds-border);
+  border-radius: 24px;
+  overflow: hidden;
+}
+.mds-team-card__photo {
+  aspect-ratio: 1 / 1;
+  background: linear-gradient(145deg, var(--mds-violet) 0%, var(--mds-plum) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mds-team-card__photo span {
+  font-family: var(--heading-font-family);
+  font-weight: 700;
+  font-size: 72px;
+  color: var(--mds-gold);
+}
+.mds-team-card__body {
+  padding: 24px;
+}
+.mds-team-card__body h2 {
+  font-size: 21px;
+  margin-bottom: 4px;
+}
+.mds-team-card__role {
+  font-weight: 600;
+  color: var(--mds-violet);
+}
+.mds-tags--small li {
+  font-size: 13px;
+  padding: 4px 10px;
+}
+.mds-team-card__li {
+  font-weight: 600;
+  color: var(--mds-violet);
+}
+
+/* ---------- Case studies (hidden) ---------- */
+.mds-case-box {
+  background: var(--mds-tint-bg);
+  border-radius: 20px;
+}
+.mds-case-box .project-details__name {
+  font-size: 18px;
+}
+.mds-case-box a {
+  color: var(--mds-violet);
+  text-decoration: underline;
+}
+.mds-result-highlight {
+  background: var(--mds-plum);
+  border-radius: 20px;
+  padding: 30px;
+  text-align: center;
+}
+.mds-result-highlight__value {
+  font-family: var(--heading-font-family);
+  font-weight: 700;
+  font-size: 44px;
+  color: var(--mds-gold);
+  margin: 0;
+}
+.mds-result-highlight__label {
+  color: var(--mds-white);
+  margin: 6px 0 0;
+}
+.mds-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 12px;
+}
+.mds-table th,
+.mds-table td {
+  border: 1px solid var(--mds-border);
+  padding: 12px 16px;
+  text-align: left;
+}
+.mds-table thead th {
+  background: var(--mds-plum);
+  color: var(--mds-white);
+}
+.mds-table tbody th {
+  font-weight: 600;
+  color: var(--mds-plum);
+  background: var(--mds-tint-bg);
+}
+
+/* The template pads every "section > .container" (--container-pt, 120px). Our sections set
+   their own padding, so remove the duplicate container padding. */
+.mds-section > .container,
+.mds-steps > .container,
+.mds-service-page > .container,
+.mds-article > .container,
+.mds-case > .container,
+.mds-blog-list > .container {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.mds-article-body .mds-wa-btn--light,
+.mds-article-sidebar .mds-wa-btn--light {
+  color: var(--mds-white);
+}
+.mds-article-body .mds-wa-btn--light:hover,
+.mds-article-sidebar .mds-wa-btn--light:hover {
+  color: var(--mds-gold);
+}
+.mds-article-sidebar .sidebar__single {
+  padding: 30px;
+  margin-bottom: 30px;
+}
+.mds-banner-sub {
+  opacity: 1;
+}
+
+/* Blog cards: neutralise the template card offsets (image pulled above the card) */
+.ks-blog-item.mds-blog-card {
+  margin-top: 0;
+  margin-bottom: 0;
+  padding: 0;
+  border-color: var(--mds-border);
+}
+.mds-blog-card .ks-blog-thumb {
+  margin: 0;
+  border-radius: 0;
+}
+.mds-blog-card .ks-blog-thumb img {
+  border-radius: 0;
+}
+.mds-home-blog.ks-blog-area {
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+
+/* Real photos in the founder / team cards */
+.mds-founder-photo--img {
+  background: var(--mds-tint-bg);
+}
+.mds-founder-photo--img img,
+.mds-team-card__photo--img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+.mds-team-card__photo--img {
+  aspect-ratio: 4 / 5;
+  background: var(--mds-tint-bg);
+}
+.mds-team-card__body h3 {
+  font-size: 21px;
+  margin-bottom: 4px;
+}
