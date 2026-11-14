@@ -4,7 +4,7 @@
    brand changes; add them here.
 
    Palette (client-approved, exactly 4 colours):
-     --mds-plum   #200F23  darkest: footer, dark sections, dark buttons, headings
+     --mds-plum   #2B0042  dark violet (was near-black #200F23): footer, dark sections, dark buttons, headings
      --mds-violet #3A0057  primary: links, icons on light, subtitles, nav hover
      --mds-gold   #F9D402  accent: main CTA (with plum text), stars, icons on dark
      --mds-white  #FFFFFF  backgrounds, text on plum/violet
@@ -13,7 +13,7 @@
    ========================================================================== */
 
 :root {
-  --mds-plum: #200F23;
+  --mds-plum: #2B0042;
   --mds-violet: #3A0057;
   --mds-gold: #F9D402;
   --mds-white: #FFFFFF;
@@ -31,22 +31,22 @@
   --theme-color-yellow: #F9D402;
   --theme-color4: #F9D402;
   --review-color: #F9D402;
-  --theme-color-dark: #200F23;
-  --theme-color-dark-rgb: 32, 15, 35;
-  --theme-color-dark2: #200F23;
-  --theme-color-dark3: #200F23;
-  --theme-color-dark4: #200F23;
-  --black2-color: #200F23;
-  --black3-color: #200F23;
-  --black4-color: #200F23;
-  --gradient-1: linear-gradient(135deg, #3A0057 0%, #200F23 100%);
-  --gradient-2: linear-gradient(135deg, #3A0057 0%, #200F23 100%);
-  --gradient-3: linear-gradient(135deg, #3A0057 0%, #200F23 100%);
+  --theme-color-dark: #2B0042;
+  --theme-color-dark-rgb: 43, 0, 66;
+  --theme-color-dark2: #2B0042;
+  --theme-color-dark3: #2B0042;
+  --theme-color-dark4: #2B0042;
+  --black2-color: #2B0042;
+  --black3-color: #2B0042;
+  --black4-color: #2B0042;
+  --gradient-1: linear-gradient(135deg, #3A0057 0%, #2B0042 100%);
+  --gradient-2: linear-gradient(135deg, #3A0057 0%, #2B0042 100%);
+  --gradient-3: linear-gradient(135deg, #3A0057 0%, #2B0042 100%);
   --text-color: #4D4354;
   --text-color2: #4D4354;
   --text-color3: #4D4354;
   --text-color4: #4D4354;
-  --text-color-theme-color4: #200F23;
+  --text-color-theme-color4: #2B0042;
   --gray-color2: #CFC6D3;
 
   --heading-font-family: "Poppins", sans-serif;
@@ -1858,4 +1858,250 @@ h3.ks-project-title {
 .mds-team-card__body h3 {
   font-size: 21px;
   margin-bottom: 4px;
+}
+
+/* ---------- Hover (rollover) fixes ---------- */
+/* Service cards: the purple fill that grows on hover hid the dark icon.
+   On hover the circle now fills gold and the icon turns dark plum. */
+.ks-service-area .ks-service-item:hover .ks-service-icon span::after {
+  background-color: var(--mds-gold);
+}
+.ks-service-area .ks-service-item:hover .ks-service-icon span svg {
+  position: relative;
+  z-index: 1;
+}
+
+/* Service card bullet lists: put each bullet on the first line of its item
+   instead of the middle of a wrapped item. */
+.ks-service-list-box ul li::after {
+  top: calc(0.935em - 2px);
+  transform: none;
+}
+
+/* Stats ("Our growth so far"): on hover the row turned yellow while the
+   number and label stayed white, so they could not be read. */
+.ks-funfact-item:hover {
+  background-color: var(--mds-gold);
+}
+.ks-funfact-item:hover .ks-funfact-number,
+.ks-funfact-item:hover span:not(.ks-funfact-icon),
+.ks-funfact-item:hover p {
+  color: var(--mds-plum);
+}
+.ks-funfact-item:hover .ks-funfact-icon {
+  background-color: var(--mds-plum);
+}
+.ks-funfact-item:hover .mds-funfact-icon i {
+  color: var(--mds-gold);
+}
+
+/* ---------- Hero: light, clean layout ---------- */
+/* White hero card instead of the pink photo background. */
+.ks-slider-item.mds-hero-slide {
+  background-image: none !important;
+  background-color: var(--mds-white);
+  box-shadow: 0 30px 80px rgba(58, 0, 87, 0.08);
+  border: 1px solid var(--mds-border);
+}
+.mds-hero-left .ks-slider-subtitle span {
+  background-color: var(--mds-tint-bg);
+  color: var(--mds-violet);
+}
+.ks-slider-title .mds-accent {
+  background: linear-gradient(90deg, var(--mds-violet) 0%, #C2188F 100%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: var(--mds-violet);
+}
+
+/* Stats row under the buttons */
+.mds-hero-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px 48px;
+  margin: 40px 0 0;
+  padding: 26px 0 0;
+  list-style: none;
+  border-top: 1px solid var(--mds-border);
+}
+.mds-hero-stats li {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.mds-hero-stats strong {
+  font-family: var(--heading-font-family);
+  font-size: 34px;
+  line-height: 1;
+  font-weight: 700;
+  color: var(--mds-violet);
+}
+.mds-hero-stats span {
+  font-size: 14px;
+  color: var(--mds-body-text);
+}
+
+/* "Digital Growth" card on the right */
+.mds-hero-right {
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+}
+.mds-hero-card {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  padding: 44px 40px 40px;
+  background: var(--mds-white);
+  border: 1px solid var(--mds-border);
+  border-radius: 28px;
+  box-shadow: 0 30px 70px rgba(58, 0, 87, 0.14);
+  text-align: center;
+  animation: mdsFloat 6s ease-in-out infinite;
+}
+.mds-hero-card__logo {
+  width: 92px;
+  height: 92px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  background: var(--mds-gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 30px rgba(249, 212, 2, 0.45);
+}
+.mds-hero-card__logo img {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: contain;
+  background: var(--mds-white);
+}
+.mds-hero-card__title {
+  margin: 0 0 4px;
+  font-family: var(--heading-font-family);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--mds-plum);
+}
+.mds-hero-card__sub {
+  margin: 0 0 30px;
+  font-size: 14px;
+  color: var(--mds-body-text);
+}
+.mds-hero-card__bars {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  display: grid;
+  gap: 16px;
+}
+.mds-hero-card__label {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--mds-plum);
+}
+.mds-hero-card__label i {
+  width: 18px;
+  color: var(--mds-violet);
+}
+.mds-hero-card__track {
+  display: block;
+  height: 8px;
+  border-radius: 8px;
+  background: var(--mds-tint-bg);
+  overflow: hidden;
+}
+.mds-hero-card__track > span {
+  display: block;
+  height: 100%;
+  width: var(--w);
+  border-radius: 8px;
+  background: var(--mds-gold);
+  transform-origin: left center;
+  animation: mdsBar 1.4s ease-out both;
+}
+.mds-hero-card__track--dark > span {
+  background: var(--mds-violet);
+}
+.mds-hero-card__float {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  box-shadow: 0 12px 28px rgba(32, 15, 35, 0.18);
+}
+.mds-hero-card__float--tl {
+  top: -22px;
+  left: -22px;
+  background: var(--mds-gold);
+  color: var(--mds-plum);
+}
+.mds-hero-card__float--r {
+  top: 38%;
+  right: -24px;
+  background: var(--mds-violet);
+  color: var(--mds-gold);
+}
+.mds-hero-card__float--br {
+  bottom: -22px;
+  left: 18%;
+  background: var(--mds-plum);
+  color: var(--mds-gold);
+}
+@keyframes mdsFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+@keyframes mdsBar {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mds-hero-card,
+  .mds-hero-card__track > span { animation: none; }
+}
+@media (max-width: 1399.98px) {
+  .mds-hero-card { padding: 38px 30px 34px; }
+}
+@media (max-width: 767.98px) {
+  .mds-hero-stats { gap: 16px 28px; margin-top: 30px; }
+  .mds-hero-stats strong { font-size: 26px; }
+}
+
+/* Slider controls under the hero: dark on the new light background */
+.ks-slider-arrow button {
+  color: var(--mds-violet);
+  border-color: rgba(58, 0, 87, 0.25);
+}
+.ks-slider-arrow button:hover {
+  color: var(--mds-plum);
+  border-color: var(--mds-gold);
+  background-color: var(--mds-gold);
+}
+.ks-slider-progress .swiper-pagination-progressbar {
+  background: rgba(58, 0, 87, 0.15);
+}
+.ks-slider-progress .swiper-pagination-progressbar .swiper-pagination-progressbar-fill {
+  background: var(--mds-violet);
+}
+.ks-slider-ratting p.mds-hero-bar {
+  color: var(--mds-plum);
+}
+
+/* Services section: the background photo is black; blend it over dark violet
+   so the black becomes violet and the pink glow stays. */
+.ks-service-area .ks-service-bg {
+  background-color: var(--mds-plum);
+}
+.ks-service-area .ks-service-bg img {
+  mix-blend-mode: screen;
 }
