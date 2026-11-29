@@ -27,14 +27,12 @@
 <meta name="twitter:image" content="https://www.YOURDOMAIN.com/images/mds/og-image.jpg">
 
 <!-- Fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/urbanist/urbanist-latin.woff2" as="font" type="font/woff2" crossorigin>
 
 <!-- Stylesheets -->
 <link href="css/bootstrap.min.css" rel="stylesheet">
 <link href="css/style.css" rel="stylesheet">
-<link href="css/mds-custom.css" rel="stylesheet">
+<link href="css/mds-custom.css?v=20261129" rel="stylesheet">
 
 <!-- Favicon -->
 <link rel="icon" href="images/logo/favicon.png" type="image/png">
@@ -62,14 +60,14 @@
 -->
 </head>
 
-<body>
+<body class="mds-legal-page">
 <div class="page-wrapper">
 
   <!-- Preloader -->
   <div class="preloader"><div class="loader"></div></div>
 
   <!-- Main Header-->
-  <header class="main-header header-style-eight inner-page">
+  <header class="main-header header-style-eight inner-page mds-header-on-light">
     <div class="container container-1630">
       <!-- Main box -->
       <div class="main-box row px-xxl-5">
@@ -231,170 +229,205 @@
   </header>
   <!--End Main Header -->
 
-  <!-- Page Title -->
-  <section class="page-title" style="background-image: url(images/background/page-title-bg.jpg);">
-    <div class="auto-container">
-      <div class="title-outer">
-        <h1 class="title">Terms & Conditions</h1>
-        <ul class="page-breadcrumb">
-          <li><a href="index.html">Home</a></li><li>Terms & Conditions</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-  <!-- End Page Title -->
-
+  <!-- Legal page (Privacy / Terms) -->
   <!-- DRAFT: owner + legal review required before publication -->
-  <section class="mds-section mds-legal pt-120 pb-100">
+  <section class="mds-lg">
     <div class="container">
-      <div class="row justify-content-center">
-        <div class="col-xl-9">
-          <p class="mds-legal__updated">Last updated: [date]</p>
-          <p>Please read these terms carefully. By engaging Manidhi Digital Solutions for services, you agree to these terms together with your signed proposal.</p>
-          <nav class="mds-legal__toc" aria-label="Contents"><h2>Contents</h2><ol><li><a href="#s1">About these terms</a></li><li><a href="#s2">Scope of work</a></li><li><a href="#s3">Fees and payments</a></li><li><a href="#s4">No guarantee of results</a></li><li><a href="#s5">Ad accounts and access</a></li><li><a href="#s6">Your responsibilities</a></li><li><a href="#s7">Ownership of deliverables</a></li><li><a href="#s8">Confidentiality</a></li><li><a href="#s9">Third-party platforms</a></li><li><a href="#s10">Limitation of liability</a></li><li><a href="#s11">Termination</a></li><li><a href="#s12">Governing law and jurisdiction</a></li><li><a href="#s13">Changes to these terms</a></li></ol></nav>
-          <section id="s1" class="mds-legal__section">
-            <h2>1. About these terms</h2>
-            <p>These terms apply to services provided by Manidhi Digital Solutions ("MDS", "we", "us") to clients ("you"). Each engagement is also governed by a written proposal or quotation. If the proposal and these terms differ, the proposal takes priority for that engagement.</p><p>Manidhi Digital Solutions<br>No. 55, Gurukiruba Nagar, Rettambedu Road, Gummidipoondi – 601201, Tamil Nadu, India<br>Email: <a href="mailto:manidhidigitalsolutions@gmail.com">manidhidigitalsolutions@gmail.com</a><br>Phone / WhatsApp: <a href="tel:+919080198927">+91 90801 98927</a></p>
-          </section>
-          <section id="s2" class="mds-legal__section">
-            <h2>2. Scope of work</h2>
-            <p>The services, deliverables, quantities, timelines and fees for each engagement are defined in your proposal. Work outside that scope, or additional revisions beyond those agreed, may be quoted separately.</p>
-          </section>
-          <section id="s3" class="mds-legal__section">
-            <h2>3. Fees and payments</h2>
-            <ul><li>Project work is usually billed <strong>50% in advance</strong>, with the balance due as stated in your proposal.</li><li>Monthly retainers are payable <strong>in advance</strong>.</li><li><strong>Advertising spend</strong> (for example Meta or Google ad budgets), <strong>GST</strong> and <strong>third-party costs</strong> (such as hosting, domains, plugins, software subscriptions and stock assets) are separate from our fees unless your proposal explicitly says otherwise.</li><li>Work may be paused if payments are overdue.</li></ul>
-          </section>
-          <section id="s4" class="mds-legal__section">
-            <h2>4. No guarantee of results</h2>
-            <p>We plan and optimise our work using agreed goals and KPIs, but we do <strong>not guarantee</strong> any specific number of leads, sales, followers, rankings or other outcomes. Results depend on factors such as your offer, market, competition, budget, tracking, platform changes and your sales follow-up.</p>
-          </section>
-          <section id="s5" class="mds-legal__section">
-            <h2>5. Ad accounts and access</h2>
-            <p>You should own your advertising accounts, business pages, website and related platform accounts, and give us the access we need to deliver the agreed work. You can remove our access at any time; doing so may stop us from continuing the work.</p>
-          </section>
-          <section id="s6" class="mds-legal__section">
-            <h2>6. Your responsibilities</h2>
-            <ul><li>Provide accurate information about your business, products and offers.</li><li>Make sure you have the rights to any content, logos, images or materials you supply, and that they don't infringe anyone else's rights.</li><li>Review and approve content, campaigns and pages in good time. Delays in approvals or information may affect timelines.</li><li>Respond to and follow up on enquiries generated by campaigns.</li></ul>
-          </section>
-          <section id="s7" class="mds-legal__section">
-            <h2>7. Ownership of deliverables</h2>
-            <p>Once you have paid in full for a deliverable, ownership of the final approved deliverable passes to you, except for third-party materials (such as fonts, stock assets or plugins), which remain subject to their own licences. We may show non-confidential work in our portfolio unless you ask us not to.</p>
-          </section>
-          <section id="s8" class="mds-legal__section">
-            <h2>8. Confidentiality</h2>
-            <p>Both parties agree to keep confidential any non-public business information shared during the engagement, and to use it only for the purpose of the work.</p>
-          </section>
-          <section id="s9" class="mds-legal__section">
-            <h2>9. Third-party platforms</h2>
-            <p>Our services often depend on platforms such as Meta (Facebook, Instagram, WhatsApp) and Google. Their policies, review processes, algorithms and account decisions — including ad rejections, restrictions or account suspensions — are outside our control. We will follow platform policies and help where we reasonably can, but we are not responsible for decisions made by these platforms.</p>
-          </section>
-          <section id="s10" class="mds-legal__section">
-            <h2>10. Limitation of liability</h2>
-            <p>To the extent permitted by law, our total liability for any claim arising from an engagement is limited to the fees you paid us for that engagement in the three months before the claim. We are not liable for indirect or consequential losses, such as loss of profit or business opportunity.</p>
-          </section>
-          <section id="s11" class="mds-legal__section">
-            <h2>11. Termination</h2>
-            <p>Either party may end an engagement as set out in the proposal, including any notice period. Fees for work completed up to the termination date remain payable. Advance payments for work not yet started are handled as stated in your proposal.</p>
-          </section>
-          <section id="s12" class="mds-legal__section">
-            <h2>12. Governing law and jurisdiction</h2>
-            <!-- CONFIRM WITH CLIENT / LAWYER: exact jurisdiction (e.g. courts at Chennai or Tiruvallur) -->
-            <p>These terms are governed by the laws of India. Any disputes will be subject to the jurisdiction of the courts of Tamil Nadu.</p>
-          </section>
-          <section id="s13" class="mds-legal__section">
-            <h2>13. Changes to these terms</h2>
-            <p>We may update these terms from time to time. The version in force when your proposal is signed applies to that engagement unless both parties agree otherwise.</p>
-          </section>
+      <header class="mds-lg-head">
+        <ul class="mds-lg-crumb">
+          <li><a href="index.html">Home</a></li><li aria-current="page">Terms &amp; Conditions</li>
+        </ul>
+        <h1>Terms &amp; Conditions</h1>
+        <p class="mds-lg-sub">The terms that apply when you work with Manidhi Digital Solutions.</p>
+        <div class="mds-lg-meta">
+          <span><i class="fas fa-clock" aria-hidden="true"></i> Last updated: [date]</span>
+          <span class="mds-lg-sep" aria-hidden="true">|</span>
+          <span>Please read carefully before using our services</span>
         </div>
+        <p class="mds-lg-intro">Please read these terms carefully. By engaging Manidhi Digital Solutions for services, you agree to these terms together with your signed proposal.</p>
+      </header>
+      <div class="mds-lg-list">
+          <section class="mds-lg-row" id="s1" aria-labelledby="s1-h">
+            <h2 id="s1-h"><span>1.</span> About these terms</h2>
+            <div class="mds-lg-body">
+              <p>These terms apply to services provided by Manidhi Digital Solutions ("MDS", "we", "us") to clients ("you"). Each engagement is also governed by a written proposal or quotation. If the proposal and these terms differ, the proposal takes priority for that engagement.</p><p>Manidhi Digital Solutions<br>No. 55, Gurukiruba Nagar, Rettambedu Road, Gummidipoondi – 601201, Tamil Nadu, India<br>Email: <a href="mailto:manidhidigitalsolutions@gmail.com">manidhidigitalsolutions@gmail.com</a><br>Phone / WhatsApp: <a href="tel:+919080198927">+91 90801 98927</a></p>
+            </div>
+          </section>
+          <section class="mds-lg-row" id="s2" aria-labelledby="s2-h">
+            <h2 id="s2-h"><span>2.</span> Scope of work</h2>
+            <div class="mds-lg-body">
+              <p>The services, deliverables, quantities, timelines and fees for each engagement are defined in your proposal. Work outside that scope, or additional revisions beyond those agreed, may be quoted separately.</p>
+            </div>
+          </section>
+          <section class="mds-lg-row" id="s3" aria-labelledby="s3-h">
+            <h2 id="s3-h"><span>3.</span> Fees and payments</h2>
+            <div class="mds-lg-body">
+              <ul><li>Project work is usually billed <strong>50% in advance</strong>, with the balance due as stated in your proposal.</li><li>Monthly retainers are payable <strong>in advance</strong>.</li><li><strong>Advertising spend</strong> (for example Meta or Google ad budgets), <strong>GST</strong> and <strong>third-party costs</strong> (such as hosting, domains, plugins, software subscriptions and stock assets) are separate from our fees unless your proposal explicitly says otherwise.</li><li>Work may be paused if payments are overdue.</li></ul>
+            </div>
+          </section>
+          <section class="mds-lg-row" id="s4" aria-labelledby="s4-h">
+            <h2 id="s4-h"><span>4.</span> No guarantee of results</h2>
+            <div class="mds-lg-body">
+              <p>We plan and optimise our work using agreed goals and KPIs, but we do <strong>not guarantee</strong> any specific number of leads, sales, followers, rankings or other outcomes. Results depend on factors such as your offer, market, competition, budget, tracking, platform changes and your sales follow-up.</p>
+            </div>
+          </section>
+          <section class="mds-lg-row" id="s5" aria-labelledby="s5-h">
+            <h2 id="s5-h"><span>5.</span> Ad accounts and access</h2>
+            <div class="mds-lg-body">
+              <p>You should own your advertising accounts, business pages, website and related platform accounts, and give us the access we need to deliver the agreed work. You can remove our access at any time; doing so may stop us from continuing the work.</p>
+            </div>
+          </section>
+          <section class="mds-lg-row" id="s6" aria-labelledby="s6-h">
+            <h2 id="s6-h"><span>6.</span> Your responsibilities</h2>
+            <div class="mds-lg-body">
+              <ul><li>Provide accurate information about your business, products and offers.</li><li>Make sure you have the rights to any content, logos, images or materials you supply, and that they don't infringe anyone else's rights.</li><li>Review and approve content, campaigns and pages in good time. Delays in approvals or information may affect timelines.</li><li>Respond to and follow up on enquiries generated by campaigns.</li></ul>
+            </div>
+          </section>
+          <section class="mds-lg-row" id="s7" aria-labelledby="s7-h">
+            <h2 id="s7-h"><span>7.</span> Ownership of deliverables</h2>
+            <div class="mds-lg-body">
+              <p>Once you have paid in full for a deliverable, ownership of the final approved deliverable passes to you, except for third-party materials (such as fonts, stock assets or plugins), which remain subject to their own licences. We may show non-confidential work in our portfolio unless you ask us not to.</p>
+            </div>
+          </section>
+          <section class="mds-lg-row" id="s8" aria-labelledby="s8-h">
+            <h2 id="s8-h"><span>8.</span> Confidentiality</h2>
+            <div class="mds-lg-body">
+              <p>Both parties agree to keep confidential any non-public business information shared during the engagement, and to use it only for the purpose of the work.</p>
+            </div>
+          </section>
+          <section class="mds-lg-row" id="s9" aria-labelledby="s9-h">
+            <h2 id="s9-h"><span>9.</span> Third-party platforms</h2>
+            <div class="mds-lg-body">
+              <p>Our services often depend on platforms such as Meta (Facebook, Instagram, WhatsApp) and Google. Their policies, review processes, algorithms and account decisions — including ad rejections, restrictions or account suspensions — are outside our control. We will follow platform policies and help where we reasonably can, but we are not responsible for decisions made by these platforms.</p>
+            </div>
+          </section>
+          <section class="mds-lg-row" id="s10" aria-labelledby="s10-h">
+            <h2 id="s10-h"><span>10.</span> Limitation of liability</h2>
+            <div class="mds-lg-body">
+              <p>To the extent permitted by law, our total liability for any claim arising from an engagement is limited to the fees you paid us for that engagement in the three months before the claim. We are not liable for indirect or consequential losses, such as loss of profit or business opportunity.</p>
+            </div>
+          </section>
+          <section class="mds-lg-row" id="s11" aria-labelledby="s11-h">
+            <h2 id="s11-h"><span>11.</span> Termination</h2>
+            <div class="mds-lg-body">
+              <p>Either party may end an engagement as set out in the proposal, including any notice period. Fees for work completed up to the termination date remain payable. Advance payments for work not yet started are handled as stated in your proposal.</p>
+            </div>
+          </section>
+          <section class="mds-lg-row" id="s12" aria-labelledby="s12-h">
+            <h2 id="s12-h"><span>12.</span> Governing law and jurisdiction</h2>
+            <div class="mds-lg-body">
+              <!-- CONFIRM WITH CLIENT / LAWYER: exact jurisdiction (e.g. courts at Chennai or Tiruvallur) -->
+            <p>These terms are governed by the laws of India. Any disputes will be subject to the jurisdiction of the courts of Tamil Nadu.</p>
+            </div>
+          </section>
+          <section class="mds-lg-row" id="s13" aria-labelledby="s13-h">
+            <h2 id="s13-h"><span>13.</span> Changes to these terms</h2>
+            <div class="mds-lg-body">
+              <p>We may update these terms from time to time. The version in force when your proposal is signed applies to that engagement unless both parties agree otherwise.</p>
+            </div>
+          </section>
+          <section class="mds-lg-row mds-lg-row--contact" id="s14" aria-labelledby="s14-h">
+            <h2 id="s14-h"><span>14.</span> Contact information</h2>
+            <div class="mds-lg-body">
+              <p>Need clarification?</p>
+              <p>If you have any questions about these terms, feel free to contact us.</p>
+              <div class="mds-lg-actions">
+                <a class="mds-lg-btn" href="page-contact.html">Contact Us <i class="fal fa-arrow-up-right" aria-hidden="true"></i></a>
+                <a class="mds-lg-btn mds-lg-btn--ghost" href="https://wa.me/919080198927" target="_blank" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp us</a>
+              </div>
+            </div>
+          </section>
       </div>
     </div>
   </section>
-
   <!-- Main Footer -->
-  <footer class="mds-footer">
-      <div class="ks-footer-area black-bg pt-115 pb-30 ks-mlr">
+  <footer class="mds-footer mds-ft" aria-labelledby="mds-ft-heading">
+      <div class="mds-ft-inner ks-mlr">
         <div class="container">
-          <div class="row">
-            <div class="col-xl-4 col-lg-6 col-md-6 ks_fade_anim" data-delay=".3">
-              <div class="ks-footer-widget mds-footer-about mb-50">
-                <div class="ks-footer-widget-logo mb-25"><a href="index.html"><img loading="lazy" width="403" height="363" src="images/logo/mds-logo.png" alt="Manidhi Digital Solutions" style="max-height:90px;width:auto"></a></div>
-                <p class="mb-25">Manidhi Digital Solutions helps businesses build a stronger online presence, generate quality enquiries and improve sales follow-up. Our services include social media marketing, Meta Ads, lead generation, websites, SEO, video marketing and marketing automation.</p>
-                <div class="ks-footer-widget-social">
-                  <a href="https://www.instagram.com/manidhidigitalsolution/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                  <a href="https://www.facebook.com/profile.php?id=61559370712322" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                  <a href="https://www.linkedin.com/in/manidhidigitalmarketingagency" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                  <a href="https://www.youtube.com/@manidhidigitalsolutions" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-                </div>
-              </div>
+          <h2 id="mds-ft-heading" class="visually-hidden">Manidhi Digital Solutions</h2>
+          <div class="mds-ft-top">
+            <div class="mds-ft-brand">
+              <a class="mds-ft-logo" href="index.html"><img loading="lazy" width="403" height="363" src="images/logo/mds-logo.png" alt="Manidhi Digital Solutions"></a>
+              <p>Manidhi Digital Solutions helps businesses build a stronger online presence, generate quality enquiries and improve sales follow-up — with a clear strategy behind every step.</p>
             </div>
-            <div class="col-xl-2 col-lg-6 col-md-6 ks_fade_anim" data-delay=".5">
-              <div class="ks-footer-widget mb-50">
-                <h4 class="ks-footer-widget-title">Explore</h4>
-                <div class="ks-footer-widget-menu">
-                  <ul>
-                    <li><a class="border-line-yellow" href="page-about.html">About</a></li>
-                    <li><a class="border-line-yellow" href="page-services.html">Services</a></li>
-                    <li><a class="border-line-yellow" href="page-industries.html">Industries</a></li>
-                    <li><a class="border-line-yellow" href="blog.html">Blog</a></li>
-                    <li><a class="border-line-yellow" href="page-faq.html">FAQ</a></li>
-                    <li><a class="border-line-yellow" href="page-careers.html">Careers</a></li>
-                    <li><a class="border-line-yellow" href="page-contact.html">Contact</a></li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-            <div class="col-xl-3 col-lg-6 col-md-6 ks_fade_anim" data-delay=".6">
-              <div class="ks-footer-widget mb-50">
-                <h4 class="ks-footer-widget-title">Services</h4>
-                <div class="ks-footer-widget-menu">
-                  <ul>
-                    <li><a class="border-line-yellow" href="service-meta-ads.html">Meta Ads</a></li>
-                    <li><a class="border-line-yellow" href="service-lead-generation.html">Lead Generation</a></li>
-                    <li><a class="border-line-yellow" href="service-website-landing-pages.html">Websites & Landing Pages</a></li>
-                    <li><a class="border-line-yellow" href="service-seo.html">SEO & Local SEO</a></li>
-                    <li><a class="border-line-yellow" href="service-build-your-brand.html">Social Media Marketing</a></li>
-                    <li><a class="border-line-yellow" href="service-scale-your-business.html">Marketing Automation</a></li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-            <div class="col-xl-3 col-lg-6 col-md-6 ks_fade_anim" data-delay=".7">
-              <div class="ks-footer-widget mb-50">
-                <h4 class="ks-footer-widget-title">Contact</h4>
-                <ul class="mds-footer-contact">
-                  <li><i class="fal fa-map-marker-alt" aria-hidden="true"></i><a class="hover-yellow" href="https://www.google.com/maps/place/Manidhi+Digital+Solution/@13.4059976,80.0562858,13z/data=!4m10!1m2!2m1!1smanidhi+digital+solutions!3m6!1s0xcbdca6077a2f7cf:0xadbc0d70bf7522f1!8m2!3d13.4059976!4d80.1283836!15sChltYW5pZGhpIGRpZ2l0YWwgc29sdXRpb25zWhsiGW1hbmlkaGkgZGlnaXRhbCBzb2x1dGlvbnOSARBtYXJrZXRpbmdfYWdlbmN54AEA!16s%2Fg%2F11wqdky4b_" target="_blank" rel="noopener">No. 55, Gurukiruba Nagar, Rettambedu Road, Gummidipoondi – 601201, Tamil Nadu, India</a></li>
-                  <li><i class="fal fa-phone-alt" aria-hidden="true"></i><a class="hover-yellow" href="tel:+919080198927">+91 90801 98927</a></li>
-                  <li><i class="fab fa-whatsapp" aria-hidden="true"></i><a class="hover-yellow" href="https://wa.me/919080198927" target="_blank" rel="noopener">WhatsApp +91 90801 98927</a></li>
-                  <li><i class="fal fa-envelope" aria-hidden="true"></i><a class="hover-yellow" href="mailto:manidhidigitalsolutions@gmail.com">manidhidigitalsolutions@gmail.com</a></li>
-                  <li><i class="fal fa-clock" aria-hidden="true"></i><span>Mon – Sat: 10:00 AM – 5:30 PM, Sunday closed</span></li>
-                </ul>
-              </div>
+            <div class="mds-ft-news">
+              <h3 class="mds-ft-news-title">Subscribe to Our Newsletter</h3>
+              <form class="mds-form mds-ft-form" novalidate aria-label="Newsletter signup">
+                <input type="hidden" name="form_type" value="Newsletter subscription">
+                <label class="visually-hidden" for="ft-email">Email address</label>
+                <input id="ft-email" name="email" type="email" placeholder="Enter your email" autocomplete="email" required>
+                <button type="submit">Subscribe <i class="fal fa-arrow-up-right" aria-hidden="true"></i></button>
+              </form>
+              <p class="mds-ft-news-note">No spam. Just practical growth tips. See our <a href="page-privacy-policy.html">Privacy Policy</a>.</p>
             </div>
           </div>
-        </div>
 
-        <!-- copyright area start -->
-        <div class="ks-copyright-area ks-copyright-ptb blue-bg ml-30 mr-30">
-          <div class="container">
-            <div class="row">
-              <div class="col-xl-6 col-lg-7">
-                <div class="ks-copyright-text text-center text-lg-start">
-                  <p>© 2026 Manidhi Digital Solutions. All rights reserved.</p>
-                </div>
-              </div>
-              <div class="col-xl-6 col-lg-5">
-                <div class="ks-copyright-navbar text-center text-lg-end">
-                  <ul>
-                    <li><a class="border-line" href="page-privacy-policy.html">Privacy Policy</a></li>
-                    <li><a class="border-line" href="page-terms.html">Terms &amp; Conditions</a></li>
-                  </ul>
-                </div>
-              </div>
+          <div class="mds-ft-cols">
+            <nav class="mds-ft-col" aria-label="Main pages">
+              <h3>Main Pages</h3>
+              <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="page-about.html">About</a></li>
+                <li><a href="page-services.html">Services</a></li>
+                <li><a href="page-industries.html">Industries</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="page-careers.html">Careers</a></li>
+                <li><a href="page-contact.html">Contact</a></li>
+              </ul>
+            </nav>
+            <nav class="mds-ft-col" aria-label="Services">
+              <h3>Services</h3>
+              <ul>
+                <li><a href="service-meta-ads.html">Meta Ads</a></li>
+                <li><a href="service-lead-generation.html">Lead Generation</a></li>
+                <li><a href="service-website-landing-pages.html">Websites &amp; Landing Pages</a></li>
+                <li><a href="service-seo.html">SEO &amp; Local SEO</a></li>
+                <li><a href="service-build-your-brand.html">Social Media Marketing</a></li>
+                <li><a href="service-scale-your-business.html">Marketing Automation</a></li>
+              </ul>
+            </nav>
+            <nav class="mds-ft-col" aria-label="Resources">
+              <h3>Resources</h3>
+              <ul>
+                <li><a href="case-studies.html">Case Studies</a></li>
+                <li><a href="page-faq.html">FAQ</a></li>
+                <li><a href="page-quote.html">Get a Quote</a></li>
+              </ul>
+            </nav>
+            <nav class="mds-ft-col" aria-label="Legal">
+              <h3>Legal</h3>
+              <ul>
+                <li><a href="page-privacy-policy.html">Privacy Policy</a></li>
+                <li><a href="page-terms.html">Terms &amp; Conditions</a></li>
+              </ul>
+            </nav>
+            <nav class="mds-ft-col" aria-label="Social links">
+              <h3>Social Links</h3>
+              <ul>
+                <li><a href="https://www.instagram.com/manidhidigitalsolution/" target="_blank" rel="noopener">Instagram</a></li>
+                <li><a href="https://www.facebook.com/profile.php?id=61559370712322" target="_blank" rel="noopener">Facebook</a></li>
+                <li><a href="https://www.linkedin.com/in/manidhidigitalmarketingagency" target="_blank" rel="noopener">LinkedIn</a></li>
+                <li><a href="https://www.youtube.com/@manidhidigitalsolutions" target="_blank" rel="noopener">YouTube</a></li>
+              </ul>
+            </nav>
+            <div class="mds-ft-col mds-ft-contact">
+              <h3>Have a question?</h3>
+              <ul>
+                <li><i class="fas fa-phone-alt" aria-hidden="true"></i><span><a href="tel:+919080198927">+91 90801 98927</a><small>Mon – Sat, 10:00 AM – 5:30 PM</small></span></li>
+                <li><i class="fab fa-whatsapp" aria-hidden="true"></i><span><a href="https://wa.me/919080198927" target="_blank" rel="noopener">WhatsApp us</a><small>Quick questions and enquiries</small></span></li>
+                <li><i class="fas fa-envelope" aria-hidden="true"></i><span><a href="mailto:manidhidigitalsolutions@gmail.com">manidhidigitalsolutions@<wbr>gmail.com</a><small>Proposals and partnerships</small></span></li>
+                <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i><span><a href="https://www.google.com/maps/place/Manidhi+Digital+Solution/@13.4059976,80.0562858,13z/data=!4m10!1m2!2m1!1smanidhi+digital+solutions!3m6!1s0xcbdca6077a2f7cf:0xadbc0d70bf7522f1!8m2!3d13.4059976!4d80.1283836!15sChltYW5pZGhpIGRpZ2l0YWwgc29sdXRpb25zWhsiGW1hbmlkaGkgZGlnaXRhbCBzb2x1dGlvbnOSARBtYXJrZXRpbmdfYWdlbmN54AEA!16s%2Fg%2F11wqdky4b_" target="_blank" rel="noopener">Gummidipoondi, Tamil Nadu</a><small>No. 55, Gurukiruba Nagar, Rettambedu Road – 601201</small></span></li>
+              </ul>
             </div>
           </div>
-        </div>
-        <!-- copyright area end -->
 
+          <div class="mds-ft-word" aria-hidden="true">Manidhi</div>
+
+          <div class="mds-ft-bottom">
+            <p>© 2026 Manidhi Digital Solutions. All rights reserved.</p>
+            <p class="mds-ft-tagline">Clarity <span>→</span> Drives <span>→</span> Strategy</p>
+          </div>
+        </div>
       </div>
     </footer>
   <!--End Main Footer -->
@@ -415,6 +448,7 @@
 <script src="js/swiper.min.js"></script>
 <script src="js/slider-int.js"></script>
 <script src="js/script.js"></script>
+<script src="js/mds-forms.js"></script>
 </body>
 
 </html>

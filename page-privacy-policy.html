@@ -27,14 +27,12 @@
 <meta name="twitter:image" content="https://www.YOURDOMAIN.com/images/mds/og-image.jpg">
 
 <!-- Fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/urbanist/urbanist-latin.woff2" as="font" type="font/woff2" crossorigin>
 
 <!-- Stylesheets -->
 <link href="css/bootstrap.min.css" rel="stylesheet">
 <link href="css/style.css" rel="stylesheet">
-<link href="css/mds-custom.css" rel="stylesheet">
+<link href="css/mds-custom.css?v=20261129" rel="stylesheet">
 
 <!-- Favicon -->
 <link rel="icon" href="images/logo/favicon.png" type="image/png">
@@ -62,14 +60,14 @@
 -->
 </head>
 
-<body>
+<body class="mds-legal-page">
 <div class="page-wrapper">
 
   <!-- Preloader -->
   <div class="preloader"><div class="loader"></div></div>
 
   <!-- Main Header-->
-  <header class="main-header header-style-eight inner-page">
+  <header class="main-header header-style-eight inner-page mds-header-on-light">
     <div class="container container-1630">
       <!-- Main box -->
       <div class="main-box row px-xxl-5">
@@ -231,173 +229,206 @@
   </header>
   <!--End Main Header -->
 
-  <!-- Page Title -->
-  <section class="page-title" style="background-image: url(images/background/page-title-bg.jpg);">
-    <div class="auto-container">
-      <div class="title-outer">
-        <h1 class="title">Privacy Policy</h1>
-        <ul class="page-breadcrumb">
-          <li><a href="index.html">Home</a></li><li>Privacy Policy</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-  <!-- End Page Title -->
-
+  <!-- Legal page (Privacy / Terms) -->
   <!-- DRAFT: owner + legal review required before publication -->
-  <section class="mds-section mds-legal pt-120 pb-100">
+  <section class="mds-lg">
     <div class="container">
-      <div class="row justify-content-center">
-        <div class="col-xl-9">
-          <p class="mds-legal__updated">Last updated: [date]</p>
-          <p>This policy explains what personal data Manidhi Digital Solutions collects through this website and our services, how we use it and the choices you have.</p>
-          <nav class="mds-legal__toc" aria-label="Contents"><h2>Contents</h2><ol><li><a href="#s1">Who we are</a></li><li><a href="#s2">Information we collect</a></li><li><a href="#s3">How we use your information</a></li><li><a href="#s4">How form submissions are processed</a></li><li><a href="#s5">WhatsApp and Google Maps</a></li><li><a href="#s6">Cookies, analytics and advertising</a></li><li><a href="#s7">How long we keep your data</a></li><li><a href="#s8">Sharing your information</a></li><li><a href="#s9">How we protect your data</a></li><li><a href="#s10">Your rights</a></li><li><a href="#s11">Grievance contact</a></li><li><a href="#s12">Changes to this policy</a></li></ol></nav>
-          <section id="s1" class="mds-legal__section">
-            <h2>1. Who we are</h2>
-            <p>Manidhi Digital Solutions ("MDS", "we", "us") is a digital marketing agency based in Gummidipoondi, Tamil Nadu, India. This policy explains how we collect, use and protect personal data when you visit our website or contact us.</p><p>Manidhi Digital Solutions<br>No. 55, Gurukiruba Nagar, Rettambedu Road, Gummidipoondi – 601201, Tamil Nadu, India<br>Email: <a href="mailto:manidhidigitalsolutions@gmail.com">manidhidigitalsolutions@gmail.com</a><br>Phone / WhatsApp: <a href="tel:+919080198927">+91 90801 98927</a></p>
+      <header class="mds-lg-head">
+        <ul class="mds-lg-crumb">
+          <li><a href="index.html">Home</a></li><li aria-current="page">Privacy Policy</li>
+        </ul>
+        <h1>Privacy Policy</h1>
+        <p class="mds-lg-sub">How we collect, use and protect your information.</p>
+        <div class="mds-lg-meta">
+          <span><i class="fas fa-clock" aria-hidden="true"></i> Last updated: [date]</span>
+          <span class="mds-lg-sep" aria-hidden="true">|</span>
+          <span>Please read carefully before using our services</span>
+        </div>
+        <p class="mds-lg-intro">This policy explains what personal data Manidhi Digital Solutions collects through this website and our services, how we use it and the choices you have.</p>
+      </header>
+      <div class="mds-lg-list">
+          <section class="mds-lg-row" id="s1" aria-labelledby="s1-h">
+            <h2 id="s1-h"><span>1.</span> Who we are</h2>
+            <div class="mds-lg-body">
+              <p>Manidhi Digital Solutions ("MDS", "we", "us") is a digital marketing agency based in Gummidipoondi, Tamil Nadu, India. This policy explains how we collect, use and protect personal data when you visit our website or contact us.</p><p>Manidhi Digital Solutions<br>No. 55, Gurukiruba Nagar, Rettambedu Road, Gummidipoondi – 601201, Tamil Nadu, India<br>Email: <a href="mailto:manidhidigitalsolutions@gmail.com">manidhidigitalsolutions@gmail.com</a><br>Phone / WhatsApp: <a href="tel:+919080198927">+91 90801 98927</a></p>
+            </div>
           </section>
-          <section id="s2" class="mds-legal__section">
-            <h2>2. Information we collect</h2>
-            <p>When you fill in an enquiry or quote form on our website, we collect the details you choose to share:</p>
+          <section class="mds-lg-row" id="s2" aria-labelledby="s2-h">
+            <h2 id="s2-h"><span>2.</span> Information we collect</h2>
+            <div class="mds-lg-body">
+              <p>When you fill in an enquiry or quote form on our website, we collect the details you choose to share:</p>
             <ul><li>Name</li><li>Phone / WhatsApp number</li><li>Email address</li><li>Business name</li><li>City / location</li><li>Service you are interested in</li><li>Monthly marketing / ad budget range</li><li>Website or social profile URL</li><li>Your message</li></ul>
             <p>If you contact us directly by phone, WhatsApp or email, we receive the information you share in that conversation. We do not ask for sensitive personal data such as financial account details or health information through our website.</p>
+            </div>
           </section>
-          <section id="s3" class="mds-legal__section">
-            <h2>3. How we use your information</h2>
-            <p>We use the information you provide to:</p>
+          <section class="mds-lg-row" id="s3" aria-labelledby="s3-h">
+            <h2 id="s3-h"><span>3.</span> How we use your information</h2>
+            <div class="mds-lg-body">
+              <p>We use the information you provide to:</p>
             <ul><li>Respond to your enquiry and arrange a discovery call</li><li>Prepare proposals and quotations</li><li>Deliver and manage services you have agreed to, including communication and reporting</li><li>Keep basic records of our communication with you</li></ul>
             <p>We process your data on the basis of your consent (given when you submit a form) and, where you become a client, to perform our agreement with you.</p>
+            </div>
           </section>
-          <section id="s4" class="mds-legal__section">
-            <h2>4. How form submissions are processed</h2>
-            <p>Our website forms are delivered to us using <strong>Web3Forms</strong>, a third-party form-processing service, which forwards your submission to our business email. Web3Forms processes this data on our behalf under its own privacy policy.</p>
+          <section class="mds-lg-row" id="s4" aria-labelledby="s4-h">
+            <h2 id="s4-h"><span>4.</span> How form submissions are processed</h2>
+            <div class="mds-lg-body">
+              <p>Our website forms are delivered to us using <strong>Web3Forms</strong>, a third-party form-processing service, which forwards your submission to our business email. Web3Forms processes this data on our behalf under its own privacy policy.</p>
+            </div>
           </section>
-          <section id="s5" class="mds-legal__section">
-            <h2>5. WhatsApp and Google Maps</h2>
-            <p>Our website includes links that open <strong>WhatsApp</strong> and an embedded <strong>Google Maps</strong> map. When you use these, WhatsApp (Meta) or Google may collect information according to their own privacy policies. We do not control the data these services collect.</p>
+          <section class="mds-lg-row" id="s5" aria-labelledby="s5-h">
+            <h2 id="s5-h"><span>5.</span> WhatsApp and Google Maps</h2>
+            <div class="mds-lg-body">
+              <p>Our website includes links that open <strong>WhatsApp</strong> and an embedded <strong>Google Maps</strong> map. When you use these, WhatsApp (Meta) or Google may collect information according to their own privacy policies. We do not control the data these services collect.</p>
+            </div>
           </section>
-          <section id="s6" class="mds-legal__section">
-            <h2>6. Cookies, analytics and advertising</h2>
-            <p>At present our website does not use analytics or advertising cookies. If we enable tools such as <strong>Google Analytics</strong> or the <strong>Meta Pixel</strong> in future to understand website usage or measure advertising, we will update this policy and, where required, ask for your consent before using them.</p>
+          <section class="mds-lg-row" id="s6" aria-labelledby="s6-h">
+            <h2 id="s6-h"><span>6.</span> Cookies, analytics and advertising</h2>
+            <div class="mds-lg-body">
+              <p>At present our website does not use analytics or advertising cookies. If we enable tools such as <strong>Google Analytics</strong> or the <strong>Meta Pixel</strong> in future to understand website usage or measure advertising, we will update this policy and, where required, ask for your consent before using them.</p>
+            </div>
           </section>
-          <section id="s7" class="mds-legal__section">
-            <h2>7. How long we keep your data</h2>
-            <p>We keep enquiry details only as long as needed to respond to you and for reasonable record-keeping. Client information is kept for the duration of our engagement and as required for legal, tax and accounting purposes. When data is no longer needed, we delete it or make it anonymous.</p>
+          <section class="mds-lg-row" id="s7" aria-labelledby="s7-h">
+            <h2 id="s7-h"><span>7.</span> How long we keep your data</h2>
+            <div class="mds-lg-body">
+              <p>We keep enquiry details only as long as needed to respond to you and for reasonable record-keeping. Client information is kept for the duration of our engagement and as required for legal, tax and accounting purposes. When data is no longer needed, we delete it or make it anonymous.</p>
+            </div>
           </section>
-          <section id="s8" class="mds-legal__section">
-            <h2>8. Sharing your information</h2>
-            <p>We do <strong>not</strong> sell your personal data. We share it only with service providers that help us operate (such as our form processor and email provider), with platforms you ask us to work on (such as Meta or Google, for your campaigns), or where required by law.</p>
+          <section class="mds-lg-row" id="s8" aria-labelledby="s8-h">
+            <h2 id="s8-h"><span>8.</span> Sharing your information</h2>
+            <div class="mds-lg-body">
+              <p>We do <strong>not</strong> sell your personal data. We share it only with service providers that help us operate (such as our form processor and email provider), with platforms you ask us to work on (such as Meta or Google, for your campaigns), or where required by law.</p>
+            </div>
           </section>
-          <section id="s9" class="mds-legal__section">
-            <h2>9. How we protect your data</h2>
-            <p>We take reasonable technical and organisational measures to protect personal data, such as limiting access to people who need it. No method of transmission or storage is completely secure, but we work to protect your information and review our practices regularly.</p>
+          <section class="mds-lg-row" id="s9" aria-labelledby="s9-h">
+            <h2 id="s9-h"><span>9.</span> How we protect your data</h2>
+            <div class="mds-lg-body">
+              <p>We take reasonable technical and organisational measures to protect personal data, such as limiting access to people who need it. No method of transmission or storage is completely secure, but we work to protect your information and review our practices regularly.</p>
+            </div>
           </section>
-          <section id="s10" class="mds-legal__section">
-            <h2>10. Your rights</h2>
-            <p>Under India's <strong>Digital Personal Data Protection Act, 2023</strong>, you have the right to:</p>
+          <section class="mds-lg-row" id="s10" aria-labelledby="s10-h">
+            <h2 id="s10-h"><span>10.</span> Your rights</h2>
+            <div class="mds-lg-body">
+              <p>Under India's <strong>Digital Personal Data Protection Act, 2023</strong>, you have the right to:</p>
             <ul><li>Request a summary of the personal data we hold about you and how it is used</li><li>Ask us to correct, complete or update your personal data</li><li>Ask us to erase your personal data, where it is no longer needed</li><li>Withdraw your consent at any time (this does not affect processing already carried out)</li><li>Raise a grievance with us, and if not resolved, with the Data Protection Board of India</li><li>Nominate another person to exercise your rights in the event of death or incapacity</li></ul>
             <p>To exercise any of these rights, email us at <a href="mailto:manidhidigitalsolutions@gmail.com">manidhidigitalsolutions@gmail.com</a>.</p>
+            </div>
           </section>
-          <section id="s11" class="mds-legal__section">
-            <h2>11. Grievance contact</h2>
-            <p>If you have a concern about how we handle your personal data, please contact our grievance contact:</p>
+          <section class="mds-lg-row" id="s11" aria-labelledby="s11-h">
+            <h2 id="s11-h"><span>11.</span> Grievance contact</h2>
+            <div class="mds-lg-body">
+              <p>If you have a concern about how we handle your personal data, please contact our grievance contact:</p>
             <p>Grievance Officer – Manidhi Digital Solutions<br>Email: <a href="mailto:manidhidigitalsolutions@gmail.com">manidhidigitalsolutions@gmail.com</a><br>Address: No. 55, Gurukiruba Nagar, Rettambedu Road, Gummidipoondi – 601201, Tamil Nadu, India</p>
             <p>We will acknowledge your request and try to resolve it promptly.</p>
+            </div>
           </section>
-          <section id="s12" class="mds-legal__section">
-            <h2>12. Changes to this policy</h2>
-            <p>We may update this policy from time to time. The latest version will always be available on this page with the "Last updated" date shown at the top.</p>
+          <section class="mds-lg-row" id="s12" aria-labelledby="s12-h">
+            <h2 id="s12-h"><span>12.</span> Changes to this policy</h2>
+            <div class="mds-lg-body">
+              <p>We may update this policy from time to time. The latest version will always be available on this page with the "Last updated" date shown at the top.</p>
+            </div>
           </section>
-        </div>
+          <section class="mds-lg-row mds-lg-row--contact" id="s13" aria-labelledby="s13-h">
+            <h2 id="s13-h"><span>13.</span> Contact information</h2>
+            <div class="mds-lg-body">
+              <p>Need clarification?</p>
+              <p>If you have any questions about this policy or how we handle your data, feel free to contact us.</p>
+              <div class="mds-lg-actions">
+                <a class="mds-lg-btn" href="page-contact.html">Contact Us <i class="fal fa-arrow-up-right" aria-hidden="true"></i></a>
+                <a class="mds-lg-btn mds-lg-btn--ghost" href="https://wa.me/919080198927" target="_blank" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp us</a>
+              </div>
+            </div>
+          </section>
       </div>
     </div>
   </section>
-
   <!-- Main Footer -->
-  <footer class="mds-footer">
-      <div class="ks-footer-area black-bg pt-115 pb-30 ks-mlr">
+  <footer class="mds-footer mds-ft" aria-labelledby="mds-ft-heading">
+      <div class="mds-ft-inner ks-mlr">
         <div class="container">
-          <div class="row">
-            <div class="col-xl-4 col-lg-6 col-md-6 ks_fade_anim" data-delay=".3">
-              <div class="ks-footer-widget mds-footer-about mb-50">
-                <div class="ks-footer-widget-logo mb-25"><a href="index.html"><img loading="lazy" width="403" height="363" src="images/logo/mds-logo.png" alt="Manidhi Digital Solutions" style="max-height:90px;width:auto"></a></div>
-                <p class="mb-25">Manidhi Digital Solutions helps businesses build a stronger online presence, generate quality enquiries and improve sales follow-up. Our services include social media marketing, Meta Ads, lead generation, websites, SEO, video marketing and marketing automation.</p>
-                <div class="ks-footer-widget-social">
-                  <a href="https://www.instagram.com/manidhidigitalsolution/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                  <a href="https://www.facebook.com/profile.php?id=61559370712322" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                  <a href="https://www.linkedin.com/in/manidhidigitalmarketingagency" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                  <a href="https://www.youtube.com/@manidhidigitalsolutions" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-                </div>
-              </div>
+          <h2 id="mds-ft-heading" class="visually-hidden">Manidhi Digital Solutions</h2>
+          <div class="mds-ft-top">
+            <div class="mds-ft-brand">
+              <a class="mds-ft-logo" href="index.html"><img loading="lazy" width="403" height="363" src="images/logo/mds-logo.png" alt="Manidhi Digital Solutions"></a>
+              <p>Manidhi Digital Solutions helps businesses build a stronger online presence, generate quality enquiries and improve sales follow-up — with a clear strategy behind every step.</p>
             </div>
-            <div class="col-xl-2 col-lg-6 col-md-6 ks_fade_anim" data-delay=".5">
-              <div class="ks-footer-widget mb-50">
-                <h4 class="ks-footer-widget-title">Explore</h4>
-                <div class="ks-footer-widget-menu">
-                  <ul>
-                    <li><a class="border-line-yellow" href="page-about.html">About</a></li>
-                    <li><a class="border-line-yellow" href="page-services.html">Services</a></li>
-                    <li><a class="border-line-yellow" href="page-industries.html">Industries</a></li>
-                    <li><a class="border-line-yellow" href="blog.html">Blog</a></li>
-                    <li><a class="border-line-yellow" href="page-faq.html">FAQ</a></li>
-                    <li><a class="border-line-yellow" href="page-careers.html">Careers</a></li>
-                    <li><a class="border-line-yellow" href="page-contact.html">Contact</a></li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-            <div class="col-xl-3 col-lg-6 col-md-6 ks_fade_anim" data-delay=".6">
-              <div class="ks-footer-widget mb-50">
-                <h4 class="ks-footer-widget-title">Services</h4>
-                <div class="ks-footer-widget-menu">
-                  <ul>
-                    <li><a class="border-line-yellow" href="service-meta-ads.html">Meta Ads</a></li>
-                    <li><a class="border-line-yellow" href="service-lead-generation.html">Lead Generation</a></li>
-                    <li><a class="border-line-yellow" href="service-website-landing-pages.html">Websites & Landing Pages</a></li>
-                    <li><a class="border-line-yellow" href="service-seo.html">SEO & Local SEO</a></li>
-                    <li><a class="border-line-yellow" href="service-build-your-brand.html">Social Media Marketing</a></li>
-                    <li><a class="border-line-yellow" href="service-scale-your-business.html">Marketing Automation</a></li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-            <div class="col-xl-3 col-lg-6 col-md-6 ks_fade_anim" data-delay=".7">
-              <div class="ks-footer-widget mb-50">
-                <h4 class="ks-footer-widget-title">Contact</h4>
-                <ul class="mds-footer-contact">
-                  <li><i class="fal fa-map-marker-alt" aria-hidden="true"></i><a class="hover-yellow" href="https://www.google.com/maps/place/Manidhi+Digital+Solution/@13.4059976,80.0562858,13z/data=!4m10!1m2!2m1!1smanidhi+digital+solutions!3m6!1s0xcbdca6077a2f7cf:0xadbc0d70bf7522f1!8m2!3d13.4059976!4d80.1283836!15sChltYW5pZGhpIGRpZ2l0YWwgc29sdXRpb25zWhsiGW1hbmlkaGkgZGlnaXRhbCBzb2x1dGlvbnOSARBtYXJrZXRpbmdfYWdlbmN54AEA!16s%2Fg%2F11wqdky4b_" target="_blank" rel="noopener">No. 55, Gurukiruba Nagar, Rettambedu Road, Gummidipoondi – 601201, Tamil Nadu, India</a></li>
-                  <li><i class="fal fa-phone-alt" aria-hidden="true"></i><a class="hover-yellow" href="tel:+919080198927">+91 90801 98927</a></li>
-                  <li><i class="fab fa-whatsapp" aria-hidden="true"></i><a class="hover-yellow" href="https://wa.me/919080198927" target="_blank" rel="noopener">WhatsApp +91 90801 98927</a></li>
-                  <li><i class="fal fa-envelope" aria-hidden="true"></i><a class="hover-yellow" href="mailto:manidhidigitalsolutions@gmail.com">manidhidigitalsolutions@gmail.com</a></li>
-                  <li><i class="fal fa-clock" aria-hidden="true"></i><span>Mon – Sat: 10:00 AM – 5:30 PM, Sunday closed</span></li>
-                </ul>
-              </div>
+            <div class="mds-ft-news">
+              <h3 class="mds-ft-news-title">Subscribe to Our Newsletter</h3>
+              <form class="mds-form mds-ft-form" novalidate aria-label="Newsletter signup">
+                <input type="hidden" name="form_type" value="Newsletter subscription">
+                <label class="visually-hidden" for="ft-email">Email address</label>
+                <input id="ft-email" name="email" type="email" placeholder="Enter your email" autocomplete="email" required>
+                <button type="submit">Subscribe <i class="fal fa-arrow-up-right" aria-hidden="true"></i></button>
+              </form>
+              <p class="mds-ft-news-note">No spam. Just practical growth tips. See our <a href="page-privacy-policy.html">Privacy Policy</a>.</p>
             </div>
           </div>
-        </div>
 
-        <!-- copyright area start -->
-        <div class="ks-copyright-area ks-copyright-ptb blue-bg ml-30 mr-30">
-          <div class="container">
-            <div class="row">
-              <div class="col-xl-6 col-lg-7">
-                <div class="ks-copyright-text text-center text-lg-start">
-                  <p>© 2026 Manidhi Digital Solutions. All rights reserved.</p>
-                </div>
-              </div>
-              <div class="col-xl-6 col-lg-5">
-                <div class="ks-copyright-navbar text-center text-lg-end">
-                  <ul>
-                    <li><a class="border-line" href="page-privacy-policy.html">Privacy Policy</a></li>
-                    <li><a class="border-line" href="page-terms.html">Terms &amp; Conditions</a></li>
-                  </ul>
-                </div>
-              </div>
+          <div class="mds-ft-cols">
+            <nav class="mds-ft-col" aria-label="Main pages">
+              <h3>Main Pages</h3>
+              <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="page-about.html">About</a></li>
+                <li><a href="page-services.html">Services</a></li>
+                <li><a href="page-industries.html">Industries</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="page-careers.html">Careers</a></li>
+                <li><a href="page-contact.html">Contact</a></li>
+              </ul>
+            </nav>
+            <nav class="mds-ft-col" aria-label="Services">
+              <h3>Services</h3>
+              <ul>
+                <li><a href="service-meta-ads.html">Meta Ads</a></li>
+                <li><a href="service-lead-generation.html">Lead Generation</a></li>
+                <li><a href="service-website-landing-pages.html">Websites &amp; Landing Pages</a></li>
+                <li><a href="service-seo.html">SEO &amp; Local SEO</a></li>
+                <li><a href="service-build-your-brand.html">Social Media Marketing</a></li>
+                <li><a href="service-scale-your-business.html">Marketing Automation</a></li>
+              </ul>
+            </nav>
+            <nav class="mds-ft-col" aria-label="Resources">
+              <h3>Resources</h3>
+              <ul>
+                <li><a href="case-studies.html">Case Studies</a></li>
+                <li><a href="page-faq.html">FAQ</a></li>
+                <li><a href="page-quote.html">Get a Quote</a></li>
+              </ul>
+            </nav>
+            <nav class="mds-ft-col" aria-label="Legal">
+              <h3>Legal</h3>
+              <ul>
+                <li><a href="page-privacy-policy.html">Privacy Policy</a></li>
+                <li><a href="page-terms.html">Terms &amp; Conditions</a></li>
+              </ul>
+            </nav>
+            <nav class="mds-ft-col" aria-label="Social links">
+              <h3>Social Links</h3>
+              <ul>
+                <li><a href="https://www.instagram.com/manidhidigitalsolution/" target="_blank" rel="noopener">Instagram</a></li>
+                <li><a href="https://www.facebook.com/profile.php?id=61559370712322" target="_blank" rel="noopener">Facebook</a></li>
+                <li><a href="https://www.linkedin.com/in/manidhidigitalmarketingagency" target="_blank" rel="noopener">LinkedIn</a></li>
+                <li><a href="https://www.youtube.com/@manidhidigitalsolutions" target="_blank" rel="noopener">YouTube</a></li>
+              </ul>
+            </nav>
+            <div class="mds-ft-col mds-ft-contact">
+              <h3>Have a question?</h3>
+              <ul>
+                <li><i class="fas fa-phone-alt" aria-hidden="true"></i><span><a href="tel:+919080198927">+91 90801 98927</a><small>Mon – Sat, 10:00 AM – 5:30 PM</small></span></li>
+                <li><i class="fab fa-whatsapp" aria-hidden="true"></i><span><a href="https://wa.me/919080198927" target="_blank" rel="noopener">WhatsApp us</a><small>Quick questions and enquiries</small></span></li>
+                <li><i class="fas fa-envelope" aria-hidden="true"></i><span><a href="mailto:manidhidigitalsolutions@gmail.com">manidhidigitalsolutions@<wbr>gmail.com</a><small>Proposals and partnerships</small></span></li>
+                <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i><span><a href="https://www.google.com/maps/place/Manidhi+Digital+Solution/@13.4059976,80.0562858,13z/data=!4m10!1m2!2m1!1smanidhi+digital+solutions!3m6!1s0xcbdca6077a2f7cf:0xadbc0d70bf7522f1!8m2!3d13.4059976!4d80.1283836!15sChltYW5pZGhpIGRpZ2l0YWwgc29sdXRpb25zWhsiGW1hbmlkaGkgZGlnaXRhbCBzb2x1dGlvbnOSARBtYXJrZXRpbmdfYWdlbmN54AEA!16s%2Fg%2F11wqdky4b_" target="_blank" rel="noopener">Gummidipoondi, Tamil Nadu</a><small>No. 55, Gurukiruba Nagar, Rettambedu Road – 601201</small></span></li>
+              </ul>
             </div>
           </div>
-        </div>
-        <!-- copyright area end -->
 
+          <div class="mds-ft-word" aria-hidden="true">Manidhi</div>
+
+          <div class="mds-ft-bottom">
+            <p>© 2026 Manidhi Digital Solutions. All rights reserved.</p>
+            <p class="mds-ft-tagline">Clarity <span>→</span> Drives <span>→</span> Strategy</p>
+          </div>
+        </div>
       </div>
     </footer>
   <!--End Main Footer -->
@@ -418,6 +449,7 @@
 <script src="js/swiper.min.js"></script>
 <script src="js/slider-int.js"></script>
 <script src="js/script.js"></script>
+<script src="js/mds-forms.js"></script>
 </body>
 
 </html>

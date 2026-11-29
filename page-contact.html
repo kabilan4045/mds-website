@@ -27,14 +27,12 @@
 <meta name="twitter:image" content="https://www.YOURDOMAIN.com/images/mds/og-image.jpg">
 
 <!-- Fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/urbanist/urbanist-latin.woff2" as="font" type="font/woff2" crossorigin>
 
 <!-- Stylesheets -->
 <link href="css/bootstrap.min.css" rel="stylesheet">
 <link href="css/style.css" rel="stylesheet">
-<link href="css/mds-custom.css" rel="stylesheet">
+<link href="css/mds-custom.css?v=20261129" rel="stylesheet">
 
 <!-- Favicon -->
 <link rel="icon" href="images/logo/favicon.png" type="image/png">
@@ -62,14 +60,14 @@
 -->
 </head>
 
-<body>
+<body class="mds-contact-page">
 <div class="page-wrapper">
 
   <!-- Preloader -->
   <div class="preloader"><div class="loader"></div></div>
 
   <!-- Main Header-->
-  <header class="main-header header-style-eight inner-page">
+  <header class="main-header header-style-eight inner-page mds-header-on-light">
     <div class="container container-1630">
       <!-- Main box -->
       <div class="main-box row px-xxl-5">
@@ -231,238 +229,224 @@
   </header>
   <!--End Main Header -->
 
-  <!-- Page Title -->
-  <section class="page-title" style="background-image: url(images/background/page-title-bg.jpg);">
-    <div class="auto-container">
-      <div class="title-outer">
-        <h1 class="title">Contact Us</h1>
-        <ul class="page-breadcrumb">
-          <li><a href="index.html">Home</a></li><li>Contact</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-  <!-- End Page Title -->
-
-  <section class="mds-section pt-120 pb-80">
+  <!-- Contact page -->
+  <section class="mds-ct" aria-labelledby="ct-heading">
     <div class="container">
-      <div class="row justify-content-center mb-50">
-        <div class="col-xl-8 text-center">
-          <span class="ks-section-subtitle"><i>//</i> get in touch</span>
-          <p class="mds-lead mt-2">Tell us about your business and what you'd like to achieve — we're happy to talk it through. WhatsApp is the fastest way to reach us during working hours.</p>
-        </div>
-      </div>
-      <div class="row g-4">
-        <div class="col-xl-3 col-md-6">
-          <div class="mds-card mds-info-card h-100">
-            <i class="fal fa-phone-alt mds-card__icon" aria-hidden="true"></i>
-            <h2>Call / WhatsApp</h2>
-            <p><a href="tel:+919080198927">+91 90801 98927</a><br><a href="https://wa.me/919080198927" target="_blank" rel="noopener">Chat on WhatsApp</a></p>
-          </div>
-        </div>
-        <div class="col-xl-3 col-md-6">
-          <div class="mds-card mds-info-card h-100">
-            <i class="fal fa-envelope mds-card__icon" aria-hidden="true"></i>
-            <h2>Email</h2>
-            <p><a href="mailto:manidhidigitalsolutions@gmail.com">manidhidigitalsolutions@gmail.com</a></p>
-          </div>
-        </div>
-        <div class="col-xl-3 col-md-6">
-          <div class="mds-card mds-info-card h-100">
-            <i class="fal fa-map-marker-alt mds-card__icon" aria-hidden="true"></i>
-            <h2>Visit Us</h2>
-            <p>No. 55, Gurukiruba Nagar, Rettambedu Road, Gummidipoondi – 601201, Tamil Nadu, India<br><a href="https://www.google.com/maps/place/Manidhi+Digital+Solution/@13.4059976,80.0562858,13z/data=!4m10!1m2!2m1!1smanidhi+digital+solutions!3m6!1s0xcbdca6077a2f7cf:0xadbc0d70bf7522f1!8m2!3d13.4059976!4d80.1283836!15sChltYW5pZGhpIGRpZ2l0YWwgc29sdXRpb25zWhsiGW1hbmlkaGkgZGlnaXRhbCBzb2x1dGlvbnOSARBtYXJrZXRpbmdfYWdlbmN54AEA!16s%2Fg%2F11wqdky4b_" target="_blank" rel="noopener">Get directions</a></p>
-          </div>
-        </div>
-        <div class="col-xl-3 col-md-6">
-          <div class="mds-card mds-info-card h-100">
-            <i class="fal fa-clock mds-card__icon" aria-hidden="true"></i>
-            <h2>Working Hours</h2>
-            <p>Mon – Sat: 10:00 AM – 5:30 PM<br>Sunday closed</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+      <header class="mds-ct-head">
+        <ul class="mds-lg-crumb"><li><a href="index.html">Home</a></li><li aria-current="page">Contact</li></ul>
+        <h1 id="ct-heading">Let’s plan your next <em>growth move</em></h1>
+        <p>Book a consultation. Tell us a little about your business and goals, and we’ll come prepared with practical ideas for your marketing.</p>
+      </header>
 
-  <section class="mds-section mds-section--tint pt-100 pb-100" aria-labelledby="contact-form-heading">
-    <div class="container">
-      <div class="row g-5">
-        <div class="col-lg-4">
-          <div class="ks-section-title-wrap"><span class="ks-section-subtitle"><i>//</i> enquiry form</span><h2 id="contact-form-heading" class="ks-section-title">Send Us an Enquiry</h2></div>
-          <p class="mt-3">Share a few details and we'll get back to you during business hours. The more you tell us about your goals, the more useful our first conversation will be.</p>
-          <p>Prefer to talk now? <a class="mds-wa-btn" href="https://wa.me/919080198927" target="_blank" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i> Chat on WhatsApp</a></p>
-        </div>
-        <div class="col-lg-8">
-          <div class="mds-form-card">
-          <form id="contact-form" class="mds-form mds-full-form" novalidate aria-label="Enquiry form">
-            <div class="row g-3">
-              <div class="col-md-6">
-                <div class="mds-field">
-                  <label for="contact-name">Name <span class="mds-req" aria-hidden="true">*</span></label>
-                  <input id="contact-name" name="name" type="text" autocomplete="name" required>
-                </div>
+      <div class="mds-ct-grid">
+        <!-- Left: enquiry form.
+             CAL.COM: to switch to online booking later, paste the cal.com inline
+             embed inside this .mds-ct-card (in place of the form, or above it). -->
+        <div class="mds-ct-card mds-ct-form-card">
+          <div class="mds-ct-card-top">
+            <div>
+              <h2>Book your consultation</h2>
+              <p>A few quick details so our first conversation is useful.</p>
+            </div>
+            <span class="mds-ct-badge"><span aria-hidden="true"></span> Strategy call</span>
+          </div>
+          <form id="contact-form" class="mds-form mds-ct-form" novalidate aria-label="Consultation request form">
+            <div class="mds-ct-row">
+              <div class="mds-ct-field">
+                <label for="contact-name">Name <span class="mds-req" aria-hidden="true">*</span></label>
+                <input id="contact-name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
               </div>
-              <div class="col-md-6">
-                <div class="mds-field">
-                  <label for="contact-phone">Phone / WhatsApp <span class="mds-req" aria-hidden="true">*</span></label>
-                  <input id="contact-phone" name="phone" type="tel" autocomplete="tel" minlength="10" required>
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="mds-field">
-                  <label for="contact-email">Email <span class="mds-req" aria-hidden="true">*</span></label>
-                  <input id="contact-email" name="email" type="email" autocomplete="email" required>
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="mds-field">
-                  <label for="contact-business">Business name</label>
-                  <input id="contact-business" name="business_name" type="text" autocomplete="organization">
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="mds-field">
-                  <label for="contact-city">City / Location</label>
-                  <input id="contact-city" name="city" type="text" autocomplete="address-level2">
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="mds-field">
-                  <label for="contact-service">Service required <span class="mds-req" aria-hidden="true">*</span></label>
-                  <select id="contact-service" name="service" required><option value="" selected disabled>Select a service</option><option value="Social Media Marketing">Social Media Marketing</option><option value="Personal Branding">Personal Branding</option><option value="Content &amp; Creative Design">Content &amp; Creative Design</option><option value="Video Marketing (Shoot &amp; Editing)">Video Marketing (Shoot &amp; Editing)</option><option value="Meta Ads (Facebook &amp; Instagram)">Meta Ads (Facebook &amp; Instagram)</option><option value="Google Ads">Google Ads</option><option value="Lead Generation">Lead Generation</option><option value="Retargeting">Retargeting</option><option value="Website Design &amp; Development">Website Design &amp; Development</option><option value="Landing Page">Landing Page</option><option value="SEO &amp; Local SEO">SEO &amp; Local SEO</option><option value="Google Business Profile">Google Business Profile</option><option value="Marketing Automation">Marketing Automation</option><option value="Sales Funnel">Sales Funnel</option><option value="Business Consulting">Business Consulting</option><option value="Digital Transformation">Digital Transformation</option><option value="Not sure – I need advice">Not sure – I need advice</option></select>
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="mds-field">
-                  <label for="contact-budget">Monthly marketing / ad budget</label>
-                  <select id="contact-budget" name="budget"><option value="" selected>Select a range</option><option value="Under ₹10,000">Under ₹10,000</option><option value="₹10,000 – ₹25,000">₹10,000 – ₹25,000</option><option value="₹25,000 – ₹50,000">₹25,000 – ₹50,000</option><option value="₹50,000 – ₹1,00,000">₹50,000 – ₹1,00,000</option><option value="Above ₹1,00,000">Above ₹1,00,000</option><option value="Not sure yet">Not sure yet</option></select>
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="mds-field">
-                  <label for="contact-website">Website or social profile URL</label>
-                  <input id="contact-website" name="website" type="url" placeholder="https://" autocomplete="url">
-                </div>
-              </div>
-              <div class="col-12">
-                <div class="mds-field">
-                  <label for="contact-message">Message <span class="mds-req" aria-hidden="true">*</span></label>
-                  <textarea id="contact-message" name="message" rows="5" placeholder="Tell us about your business, goals and what you need help with" required></textarea>
-                </div>
-              </div>
-              <div class="col-12">
-                <div class="mds-consent">
-                  <input id="contact-consent" name="consent" type="checkbox" value="Yes" required>
-                  <label for="contact-consent">I agree to be contacted by Manidhi Digital Solutions about my enquiry and accept the <a href="page-privacy-policy.html">Privacy Policy</a>. <span class="mds-req" aria-hidden="true">*</span></label>
-                </div>
-              </div>
-              <div class="col-12">
-                <button type="submit" class="ks-btn-black yellow-bg"><span><span class="text-1">Send Enquiry</span><span class="text-2">Send Enquiry</span></span><i><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg></i></button>
-                <p class="mds-small mt-3 mb-0">Fields marked * are required.</p>
+              <div class="mds-ct-field">
+                <label for="contact-phone">Phone / WhatsApp <span class="mds-req" aria-hidden="true">*</span></label>
+                <input id="contact-phone" name="phone" type="tel" placeholder="+91" autocomplete="tel" minlength="10" required>
               </div>
             </div>
+            <div class="mds-ct-row">
+              <div class="mds-ct-field">
+                <label for="contact-email">Email <span class="mds-req" aria-hidden="true">*</span></label>
+                <input id="contact-email" name="email" type="email" placeholder="you@business.com" autocomplete="email" required>
+              </div>
+              <div class="mds-ct-field">
+                <label for="contact-business">Business name</label>
+                <input id="contact-business" name="business_name" type="text" placeholder="Your business" autocomplete="organization">
+              </div>
+            </div>
+            <div class="mds-ct-row">
+              <div class="mds-ct-field">
+                <label for="contact-website">Website or Instagram</label>
+                <input id="contact-website" name="website" type="text" placeholder="yourbusiness.com or @yourbrand" autocomplete="url">
+              </div>
+              <div class="mds-ct-field">
+                <label for="contact-city">City / Location</label>
+                <input id="contact-city" name="city" type="text" placeholder="Chennai" autocomplete="address-level2">
+              </div>
+            </div>
+            <div class="mds-ct-row">
+              <div class="mds-ct-field">
+                <label for="contact-service">Service required <span class="mds-req" aria-hidden="true">*</span></label>
+                <select id="contact-service" name="service" required><option value="" selected disabled>Select a service</option><option value="Social Media Marketing">Social Media Marketing</option><option value="Personal Branding">Personal Branding</option><option value="Content &amp; Creative Design">Content &amp; Creative Design</option><option value="Video Marketing (Shoot &amp; Editing)">Video Marketing (Shoot &amp; Editing)</option><option value="Meta Ads (Facebook &amp; Instagram)">Meta Ads (Facebook &amp; Instagram)</option><option value="Google Ads">Google Ads</option><option value="Lead Generation">Lead Generation</option><option value="Retargeting">Retargeting</option><option value="Website Design &amp; Development">Website Design &amp; Development</option><option value="Landing Page">Landing Page</option><option value="SEO &amp; Local SEO">SEO &amp; Local SEO</option><option value="Google Business Profile">Google Business Profile</option><option value="Marketing Automation">Marketing Automation</option><option value="Sales Funnel">Sales Funnel</option><option value="Business Consulting">Business Consulting</option><option value="Digital Transformation">Digital Transformation</option><option value="Not sure – I need advice">Not sure – I need advice</option></select>
+              </div>
+              <div class="mds-ct-field">
+                <label for="contact-budget">Monthly budget</label>
+                <select id="contact-budget" name="budget"><option value="" selected>Select a range</option><option value="Under ₹10,000">Under ₹10,000</option><option value="₹10,000 – ₹25,000">₹10,000 – ₹25,000</option><option value="₹25,000 – ₹50,000">₹25,000 – ₹50,000</option><option value="₹50,000 – ₹1,00,000">₹50,000 – ₹1,00,000</option><option value="Above ₹1,00,000">Above ₹1,00,000</option><option value="Not sure yet">Not sure yet</option></select>
+              </div>
+            </div>
+            <div class="mds-ct-field">
+              <label for="contact-message">Anything we should know? <span class="mds-req" aria-hidden="true">*</span></label>
+              <textarea id="contact-message" name="message" rows="5" placeholder="Goals, offers, what’s worked so far…" required></textarea>
+            </div>
+            <div class="mds-consent mds-ct-consent">
+              <input id="contact-consent" name="consent" type="checkbox" value="Yes" required>
+              <label for="contact-consent">I agree to be contacted by Manidhi Digital Solutions about my enquiry and accept the <a href="page-privacy-policy.html">Privacy Policy</a>. <span class="mds-req" aria-hidden="true">*</span></label>
+            </div>
+            <button type="submit" class="mds-ct-submit">Book my consultation <i class="fal fa-arrow-up-right" aria-hidden="true"></i></button>
+            <p class="mds-ct-note">No pitch deck. You leave with clear next steps either way.</p>
           </form>
-          </div>
         </div>
+
+        <!-- Right: what you get + founder quote -->
+        <aside class="mds-ct-side">
+          <div class="mds-ct-card">
+            <h2 class="mds-ct-side-title">You’ll <em>get</em></h2>
+            <ul class="mds-ct-checks">
+              <li>A discovery call about your business, goals and offer</li>
+              <li>A quick review of your current marketing</li>
+              <li>Clear KPIs to track: enquiries, cost per lead, lead quality</li>
+              <li>A practical plan and quote built around your budget</li>
+            </ul>
+          </div>
+          <figure class="mds-ct-card mds-ct-quote">
+            <blockquote>“Your business does not need more random marketing activity. It needs a clear strategy, consistent execution and a system that turns attention into enquiries and customers.”</blockquote>
+            <figcaption>
+              <img loading="lazy" width="48" height="48" src="images/mds/founder-raji.jpg" alt="">
+              <span><strong>Rajeswari Kumaravel (Raji)</strong>Founder &amp; Digital Marketing Strategist</span>
+            </figcaption>
+          </figure>
+        </aside>
       </div>
     </div>
   </section>
 
+  <!-- Contact options -->
+  <section class="mds-ct-reach" aria-labelledby="reach-heading">
+    <div class="container">
+      <h2 id="reach-heading">We’d love to hear <br>from you</h2>
+      <div class="mds-ct-reach-grid">
+        <a class="mds-ct-reach-card" href="mailto:manidhidigitalsolutions@gmail.com">
+          <span class="mds-ct-reach-icon"><i class="fal fa-envelope" aria-hidden="true"></i></span>
+          <strong>manidhidigitalsolutions@<wbr>gmail.com</strong>
+          <span>Proposals, partnerships and detailed enquiries</span>
+        </a>
+        <a class="mds-ct-reach-card" href="https://wa.me/919080198927" target="_blank" rel="noopener">
+          <span class="mds-ct-reach-icon"><i class="fab fa-whatsapp" aria-hidden="true"></i></span>
+          <strong>WhatsApp us</strong>
+          <span>The fastest way to reach us during working hours</span>
+        </a>
+        <a class="mds-ct-reach-card" href="https://www.google.com/maps/place/Manidhi+Digital+Solution/@13.4059976,80.0562858,13z/data=!4m10!1m2!2m1!1smanidhi+digital+solutions!3m6!1s0xcbdca6077a2f7cf:0xadbc0d70bf7522f1!8m2!3d13.4059976!4d80.1283836!15sChltYW5pZGhpIGRpZ2l0YWwgc29sdXRpb25zWhsiGW1hbmlkaGkgZGlnaXRhbCBzb2x1dGlvbnOSARBtYXJrZXRpbmdfYWdlbmN54AEA!16s%2Fg%2F11wqdky4b_" target="_blank" rel="noopener">
+          <span class="mds-ct-reach-icon"><i class="fal fa-map-marker-alt" aria-hidden="true"></i></span>
+          <strong>Gummidipoondi, Tamil Nadu</strong>
+          <span>No. 55, Gurukiruba Nagar, Rettambedu Road – 601201</span>
+        </a>
+        <a class="mds-ct-reach-card" href="tel:+919080198927">
+          <span class="mds-ct-reach-icon"><i class="fal fa-phone-alt" aria-hidden="true"></i></span>
+          <strong>+91 90801 98927</strong>
+          <span>Mon – Sat, 10:00 AM – 5:30 PM · Sunday closed</span>
+        </a>
+      </div>
+    </div>
+  </section>
   <section class="map-section mds-map" aria-label="Map">
     <iframe class="map w-100" src="https://maps.google.com/maps?q=13.4059976,80.1283836&amp;z=15&amp;hl=en&amp;output=embed" title="Manidhi Digital Solutions location" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
   </section>
-  <section class="mds-section pt-40 pb-60">
-    <div class="container text-center">
-      <p class="mds-lead mb-0"><i class="fal fa-location-dot" aria-hidden="true"></i> Based in Gummidipoondi — serving clients across Chennai, Tiruvallur, Red Hills, Tamil Nadu and India.</p>
-    </div>
-  </section>
 
   <!-- Main Footer -->
-  <footer class="mds-footer">
-      <div class="ks-footer-area black-bg pt-115 pb-30 ks-mlr">
+  <footer class="mds-footer mds-ft" aria-labelledby="mds-ft-heading">
+      <div class="mds-ft-inner ks-mlr">
         <div class="container">
-          <div class="row">
-            <div class="col-xl-4 col-lg-6 col-md-6 ks_fade_anim" data-delay=".3">
-              <div class="ks-footer-widget mds-footer-about mb-50">
-                <div class="ks-footer-widget-logo mb-25"><a href="index.html"><img loading="lazy" width="403" height="363" src="images/logo/mds-logo.png" alt="Manidhi Digital Solutions" style="max-height:90px;width:auto"></a></div>
-                <p class="mb-25">Manidhi Digital Solutions helps businesses build a stronger online presence, generate quality enquiries and improve sales follow-up. Our services include social media marketing, Meta Ads, lead generation, websites, SEO, video marketing and marketing automation.</p>
-                <div class="ks-footer-widget-social">
-                  <a href="https://www.instagram.com/manidhidigitalsolution/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                  <a href="https://www.facebook.com/profile.php?id=61559370712322" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                  <a href="https://www.linkedin.com/in/manidhidigitalmarketingagency" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                  <a href="https://www.youtube.com/@manidhidigitalsolutions" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-                </div>
-              </div>
+          <h2 id="mds-ft-heading" class="visually-hidden">Manidhi Digital Solutions</h2>
+          <div class="mds-ft-top">
+            <div class="mds-ft-brand">
+              <a class="mds-ft-logo" href="index.html"><img loading="lazy" width="403" height="363" src="images/logo/mds-logo.png" alt="Manidhi Digital Solutions"></a>
+              <p>Manidhi Digital Solutions helps businesses build a stronger online presence, generate quality enquiries and improve sales follow-up — with a clear strategy behind every step.</p>
             </div>
-            <div class="col-xl-2 col-lg-6 col-md-6 ks_fade_anim" data-delay=".5">
-              <div class="ks-footer-widget mb-50">
-                <h4 class="ks-footer-widget-title">Explore</h4>
-                <div class="ks-footer-widget-menu">
-                  <ul>
-                    <li><a class="border-line-yellow" href="page-about.html">About</a></li>
-                    <li><a class="border-line-yellow" href="page-services.html">Services</a></li>
-                    <li><a class="border-line-yellow" href="page-industries.html">Industries</a></li>
-                    <li><a class="border-line-yellow" href="blog.html">Blog</a></li>
-                    <li><a class="border-line-yellow" href="page-faq.html">FAQ</a></li>
-                    <li><a class="border-line-yellow" href="page-careers.html">Careers</a></li>
-                    <li><a class="border-line-yellow" href="page-contact.html">Contact</a></li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-            <div class="col-xl-3 col-lg-6 col-md-6 ks_fade_anim" data-delay=".6">
-              <div class="ks-footer-widget mb-50">
-                <h4 class="ks-footer-widget-title">Services</h4>
-                <div class="ks-footer-widget-menu">
-                  <ul>
-                    <li><a class="border-line-yellow" href="service-meta-ads.html">Meta Ads</a></li>
-                    <li><a class="border-line-yellow" href="service-lead-generation.html">Lead Generation</a></li>
-                    <li><a class="border-line-yellow" href="service-website-landing-pages.html">Websites & Landing Pages</a></li>
-                    <li><a class="border-line-yellow" href="service-seo.html">SEO & Local SEO</a></li>
-                    <li><a class="border-line-yellow" href="service-build-your-brand.html">Social Media Marketing</a></li>
-                    <li><a class="border-line-yellow" href="service-scale-your-business.html">Marketing Automation</a></li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-            <div class="col-xl-3 col-lg-6 col-md-6 ks_fade_anim" data-delay=".7">
-              <div class="ks-footer-widget mb-50">
-                <h4 class="ks-footer-widget-title">Contact</h4>
-                <ul class="mds-footer-contact">
-                  <li><i class="fal fa-map-marker-alt" aria-hidden="true"></i><a class="hover-yellow" href="https://www.google.com/maps/place/Manidhi+Digital+Solution/@13.4059976,80.0562858,13z/data=!4m10!1m2!2m1!1smanidhi+digital+solutions!3m6!1s0xcbdca6077a2f7cf:0xadbc0d70bf7522f1!8m2!3d13.4059976!4d80.1283836!15sChltYW5pZGhpIGRpZ2l0YWwgc29sdXRpb25zWhsiGW1hbmlkaGkgZGlnaXRhbCBzb2x1dGlvbnOSARBtYXJrZXRpbmdfYWdlbmN54AEA!16s%2Fg%2F11wqdky4b_" target="_blank" rel="noopener">No. 55, Gurukiruba Nagar, Rettambedu Road, Gummidipoondi – 601201, Tamil Nadu, India</a></li>
-                  <li><i class="fal fa-phone-alt" aria-hidden="true"></i><a class="hover-yellow" href="tel:+919080198927">+91 90801 98927</a></li>
-                  <li><i class="fab fa-whatsapp" aria-hidden="true"></i><a class="hover-yellow" href="https://wa.me/919080198927" target="_blank" rel="noopener">WhatsApp +91 90801 98927</a></li>
-                  <li><i class="fal fa-envelope" aria-hidden="true"></i><a class="hover-yellow" href="mailto:manidhidigitalsolutions@gmail.com">manidhidigitalsolutions@gmail.com</a></li>
-                  <li><i class="fal fa-clock" aria-hidden="true"></i><span>Mon – Sat: 10:00 AM – 5:30 PM, Sunday closed</span></li>
-                </ul>
-              </div>
+            <div class="mds-ft-news">
+              <h3 class="mds-ft-news-title">Subscribe to Our Newsletter</h3>
+              <form class="mds-form mds-ft-form" novalidate aria-label="Newsletter signup">
+                <input type="hidden" name="form_type" value="Newsletter subscription">
+                <label class="visually-hidden" for="ft-email">Email address</label>
+                <input id="ft-email" name="email" type="email" placeholder="Enter your email" autocomplete="email" required>
+                <button type="submit">Subscribe <i class="fal fa-arrow-up-right" aria-hidden="true"></i></button>
+              </form>
+              <p class="mds-ft-news-note">No spam. Just practical growth tips. See our <a href="page-privacy-policy.html">Privacy Policy</a>.</p>
             </div>
           </div>
-        </div>
 
-        <!-- copyright area start -->
-        <div class="ks-copyright-area ks-copyright-ptb blue-bg ml-30 mr-30">
-          <div class="container">
-            <div class="row">
-              <div class="col-xl-6 col-lg-7">
-                <div class="ks-copyright-text text-center text-lg-start">
-                  <p>© 2026 Manidhi Digital Solutions. All rights reserved.</p>
-                </div>
-              </div>
-              <div class="col-xl-6 col-lg-5">
-                <div class="ks-copyright-navbar text-center text-lg-end">
-                  <ul>
-                    <li><a class="border-line" href="page-privacy-policy.html">Privacy Policy</a></li>
-                    <li><a class="border-line" href="page-terms.html">Terms &amp; Conditions</a></li>
-                  </ul>
-                </div>
-              </div>
+          <div class="mds-ft-cols">
+            <nav class="mds-ft-col" aria-label="Main pages">
+              <h3>Main Pages</h3>
+              <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="page-about.html">About</a></li>
+                <li><a href="page-services.html">Services</a></li>
+                <li><a href="page-industries.html">Industries</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="page-careers.html">Careers</a></li>
+                <li><a href="page-contact.html">Contact</a></li>
+              </ul>
+            </nav>
+            <nav class="mds-ft-col" aria-label="Services">
+              <h3>Services</h3>
+              <ul>
+                <li><a href="service-meta-ads.html">Meta Ads</a></li>
+                <li><a href="service-lead-generation.html">Lead Generation</a></li>
+                <li><a href="service-website-landing-pages.html">Websites &amp; Landing Pages</a></li>
+                <li><a href="service-seo.html">SEO &amp; Local SEO</a></li>
+                <li><a href="service-build-your-brand.html">Social Media Marketing</a></li>
+                <li><a href="service-scale-your-business.html">Marketing Automation</a></li>
+              </ul>
+            </nav>
+            <nav class="mds-ft-col" aria-label="Resources">
+              <h3>Resources</h3>
+              <ul>
+                <li><a href="case-studies.html">Case Studies</a></li>
+                <li><a href="page-faq.html">FAQ</a></li>
+                <li><a href="page-quote.html">Get a Quote</a></li>
+              </ul>
+            </nav>
+            <nav class="mds-ft-col" aria-label="Legal">
+              <h3>Legal</h3>
+              <ul>
+                <li><a href="page-privacy-policy.html">Privacy Policy</a></li>
+                <li><a href="page-terms.html">Terms &amp; Conditions</a></li>
+              </ul>
+            </nav>
+            <nav class="mds-ft-col" aria-label="Social links">
+              <h3>Social Links</h3>
+              <ul>
+                <li><a href="https://www.instagram.com/manidhidigitalsolution/" target="_blank" rel="noopener">Instagram</a></li>
+                <li><a href="https://www.facebook.com/profile.php?id=61559370712322" target="_blank" rel="noopener">Facebook</a></li>
+                <li><a href="https://www.linkedin.com/in/manidhidigitalmarketingagency" target="_blank" rel="noopener">LinkedIn</a></li>
+                <li><a href="https://www.youtube.com/@manidhidigitalsolutions" target="_blank" rel="noopener">YouTube</a></li>
+              </ul>
+            </nav>
+            <div class="mds-ft-col mds-ft-contact">
+              <h3>Have a question?</h3>
+              <ul>
+                <li><i class="fas fa-phone-alt" aria-hidden="true"></i><span><a href="tel:+919080198927">+91 90801 98927</a><small>Mon – Sat, 10:00 AM – 5:30 PM</small></span></li>
+                <li><i class="fab fa-whatsapp" aria-hidden="true"></i><span><a href="https://wa.me/919080198927" target="_blank" rel="noopener">WhatsApp us</a><small>Quick questions and enquiries</small></span></li>
+                <li><i class="fas fa-envelope" aria-hidden="true"></i><span><a href="mailto:manidhidigitalsolutions@gmail.com">manidhidigitalsolutions@<wbr>gmail.com</a><small>Proposals and partnerships</small></span></li>
+                <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i><span><a href="https://www.google.com/maps/place/Manidhi+Digital+Solution/@13.4059976,80.0562858,13z/data=!4m10!1m2!2m1!1smanidhi+digital+solutions!3m6!1s0xcbdca6077a2f7cf:0xadbc0d70bf7522f1!8m2!3d13.4059976!4d80.1283836!15sChltYW5pZGhpIGRpZ2l0YWwgc29sdXRpb25zWhsiGW1hbmlkaGkgZGlnaXRhbCBzb2x1dGlvbnOSARBtYXJrZXRpbmdfYWdlbmN54AEA!16s%2Fg%2F11wqdky4b_" target="_blank" rel="noopener">Gummidipoondi, Tamil Nadu</a><small>No. 55, Gurukiruba Nagar, Rettambedu Road – 601201</small></span></li>
+              </ul>
             </div>
           </div>
-        </div>
-        <!-- copyright area end -->
 
+          <div class="mds-ft-word" aria-hidden="true">Manidhi</div>
+
+          <div class="mds-ft-bottom">
+            <p>© 2026 Manidhi Digital Solutions. All rights reserved.</p>
+            <p class="mds-ft-tagline">Clarity <span>→</span> Drives <span>→</span> Strategy</p>
+          </div>
+        </div>
       </div>
     </footer>
   <!--End Main Footer -->

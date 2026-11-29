@@ -30,7 +30,7 @@ License: copyright commercial
 24. Testimonial Section / Two
 25. Main Footer
 **********************************************/
-/* Google Fonts (Poppins + Inter) are loaded with <link> tags in each page <head>. */
+/* Google Font (Urbanist) is loaded with <link> tags in each page <head>. */
 @import url("animate.css");
 @import url("swiper.min.css");
 @import url("fontawesome-free.css");
@@ -86,10 +86,10 @@ License: copyright commercial
   --link-color: var(--theme-color-dark);
   --link-hover-color: var(--theme-color-dark);
   --body-color: #ffffff;
-  --heading-font-family: "Poppins", sans-serif;
-  --body-font-family: "Inter", sans-serif;
-  --manrope-font: "Inter", sans-serif;
-  --outfit-font: "Poppins", sans-serif;
+  --heading-font-family: "Urbanist", sans-serif;
+  --body-font-family: "Urbanist", sans-serif;
+  --manrope-font: "Urbanist", sans-serif;
+  --outfit-font: "Urbanist", sans-serif;
   --fontawesome: "Font Awesome 6 Pro";
   --body-font-size: 16px;
   --body-line-height: 28px;
@@ -19500,7 +19500,7 @@ Section Title
   font-size: 18px;
   color: #707070;
   font-style: italic;
-  font-family: "Jost", sans-serif;
+  font-family: "Urbanist", sans-serif;
   margin-bottom: 5px;
 }
 
@@ -19734,7 +19734,7 @@ table.tbl-shopping-cart > tfoot > tr > th {
   display: block;
   font-size: 14px;
   line-height: 24px;
-  font-family: "Poppins", sans-serif;
+  font-family: "Urbanist", sans-serif;
   font-weight: 600;
   color: #2B0042;
 }
