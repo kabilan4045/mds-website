@@ -57,6 +57,16 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://www.YOURDOMAIN.com/service-graphic-design.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.YOURDOMAIN.com/service-video-editing.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://www.YOURDOMAIN.com/page-industries.html</loc>
     <lastmod>2026-10-31</lastmod>
     <priority>0.6</priority>

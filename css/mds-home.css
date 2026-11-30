@@ -550,7 +550,7 @@
   display: inline-block;
   padding: 5px 12px;
   border-radius: 100px;
-  font-size: 11px;
+  font-size: 12px;
   background: var(--h-pink-soft);
   color: var(--h-violet);
 }
@@ -1178,3 +1178,231 @@
   .mds-hx-person { height: auto; }
   .mds-hx-tags { justify-content: flex-start; max-width: none; }
 }
+
+/* ---------- Header sits on the violet hero (no light strip) -------------------- */
+.mds-home .main-header.header-style-one {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: transparent;
+}
+.mds-home .mds-hx { padding-top: 0; background: #2B0042; }
+.mds-home .mds-hx-inner {
+  padding-top: 170px;            /* room for the header that now floats over it */
+  min-height: clamp(760px, 100vh, 1000px);
+}
+.mds-home .header-style-one > .container .main-menu .navigation > li > a,
+.mds-home .header-style-one > .container .main-menu .navigation > li.dropdown .dropdown-btn,
+.mds-home .header-style-one > .container .main-menu .navigation > li.dropdown > a:after {
+  color: #fff;
+}
+.mds-home .header-style-one > .container .main-menu .navigation > li:hover > a,
+.mds-home .header-style-one > .container .main-menu .navigation > li.current > a {
+  color: var(--h-gold);
+}
+.mds-home .header-style-one > .container .outer-box .mobile-nav-toggler span { background-color: #fff; }
+
+/* two stats now: one each side, clear of the founder's head */
+.mds-hx-stats { display: flex; justify-content: space-between; gap: 20px; }
+.mds-hx-stats li:last-child { align-items: flex-end; text-align: right; }
+
+@media (max-width: 991.98px) {
+  .mds-home .mds-hx-inner { padding-top: 120px; min-height: 0; }
+}
+/* line the header up with the hero content edges */
+@media (min-width: 992px) {
+  .mds-home .header-style-one > .container { max-width: none; padding-left: clamp(24px, 4vw, 64px); padding-right: clamp(24px, 4vw, 64px); }
+}
+
+
+/* ---------- Hero: big condensed headline (Anton) ------------------------------ */
+@font-face {
+  font-family: "Anton";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/anton/anton-latin.woff2") format("woff2");
+}
+.mds-hx-copy { max-width: none; }
+.mds-hx-copy h1 {
+  margin: 0 0 30px;
+  font-family: "Anton", "Urbanist", Impact, sans-serif;
+  font-weight: 400;
+  font-size: clamp(56px, 6.4vw, 112px);
+  line-height: 0.95;
+  letter-spacing: 0.005em;
+  text-transform: uppercase;
+  color: #fff;
+}
+.mds-hx-eyebrow { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 18px; }
+.mds-hx-eyebrow::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--h-gold); }
+.mds-hx-side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 22px;
+  max-width: 380px;
+}
+.mds-hx-side p {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.5;
+  font-weight: 600;
+  color: #fff;
+  text-align: left;
+}
+.mds-hx-side .mds-hx-tags { max-width: none; }
+@media (max-width: 1199.98px) {
+  .mds-hx-side { max-width: 290px; }
+  .mds-hx-side p { font-size: 16px; }
+}
+@media (max-width: 991.98px) {
+  .mds-hx-copy h1 { font-size: clamp(48px, 13vw, 84px); margin-bottom: 0; }
+  /* phones: eyebrow, headline, paragraph, buttons, tags */
+  .mds-hx-bottom { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
+  .mds-hx-copy, .mds-hx-side { display: contents; }
+  .mds-hx-eyebrow { order: 1; }
+  .mds-hx-copy h1 { order: 2; }
+  .mds-hx-side p { order: 3; margin-top: 18px; font-size: 17px; font-weight: 500; }
+  .mds-hx-actions { order: 4; margin-top: 24px; }
+  .mds-hx-side .mds-hx-tags { order: 5; margin-top: 24px; }
+}
+@media (min-width: 992px) {
+  .mds-home .mds-hx-inner { padding-bottom: 104px; }   /* clear the floating chat + WhatsApp buttons */
+  .mds-hx-person { left: 53%; }
+  .mds-hx-copy h1 { font-size: clamp(56px, 6.2vw, 108px); }
+}
+@media (max-width: 991.98px) {
+  .mds-hx-copy h1 br:first-of-type { display: none; }    /* 2 lines on phones: "Your Digital Growth / Partner" */
+}
+@media (max-width: 991.98px) {
+  .mds-hx-copy h1 { font-size: clamp(52px, 15vw, 88px); }
+}
+
+/* phones/tablets: the founder cutout ended in a hard straight line at the waist.
+   Fade its bottom into the hero and let the headline overlap the fade. */
+@media (max-width: 991.98px) {
+  .mds-hx-person img {
+    -webkit-mask-image: linear-gradient(180deg, #000 58%, rgba(0, 0, 0, 0.6) 76%, transparent 96%);
+            mask-image: linear-gradient(180deg, #000 58%, rgba(0, 0, 0, 0.6) 76%, transparent 96%);
+  }
+  .mds-hx-bottom { position: relative; z-index: 2; margin-top: -64px; }
+}
+
+/* ---------- Video testimonials (Wistia, js/mds-video.js) ---------------------- */
+.mds-vt-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+  align-items: stretch;
+}
+.mds-vt-card {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.mds-vt-frame {
+  position: relative;
+  overflow: hidden;
+  border-radius: 22px;
+  background: #2B0042;
+  box-shadow: 0 24px 50px rgba(58, 0, 87, 0.18);
+  transform: translateZ(0);
+}
+.mds-vt-frame wistia-player { display: block; width: 100%; }
+.mds-vt-frame wistia-player:not(:defined) {
+  padding-top: 177.78%;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.mds-vt-card:nth-child(even) { margin-top: 36px; }
+.mds-vt-card figcaption {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 4px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--h-ink);
+}
+.mds-vt-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  height: 26px;
+  padding: 0 8px;
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #fff;
+  background: linear-gradient(135deg, #5A0E84 0%, #C2185B 100%);
+}
+
+/* "Your story could be next" card */
+.mds-vt-cta {
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 30px 26px;
+  aspect-ratio: 9 / 16;
+  border-radius: 22px;
+  text-decoration: none !important;
+  color: #fff !important;
+  background:
+    radial-gradient(90% 60% at 100% 0%, rgba(232, 69, 156, 0.55) 0%, rgba(232, 69, 156, 0) 65%),
+    radial-gradient(70% 50% at 0% 100%, rgba(249, 212, 2, 0.18) 0%, rgba(249, 212, 2, 0) 60%),
+    linear-gradient(160deg, #4B0A6E 0%, #3A0057 45%, #22003A 100%);
+  box-shadow: 0 24px 50px rgba(58, 0, 87, 0.25);
+  transition: transform 0.35s cubic-bezier(.2,.7,.2,1), box-shadow 0.35s ease;
+}
+.mds-vt-cta:hover { transform: translateY(-6px); box-shadow: 0 32px 60px rgba(58, 0, 87, 0.32); }
+.mds-vt-cta-icon {
+  width: 56px; height: 56px; margin-bottom: auto;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 50%;
+  font-size: 20px;
+  color: #2B0042;
+  background: var(--h-gold);
+  box-shadow: 0 0 0 8px rgba(249, 212, 2, 0.15);
+}
+.mds-vt-cta strong { font-size: 26px; line-height: 1.12; font-weight: 700; letter-spacing: -0.02em; }
+.mds-vt-cta > span:not([class]) { font-size: 15px; line-height: 1.5; color: rgba(255, 255, 255, 0.78); }
+.mds-vt-cta-btn {
+  align-self: flex-start;
+  display: inline-flex; align-items: center; gap: 8px;
+  margin-top: 6px;
+  padding: 11px 18px;
+  border-radius: 100px;
+  font-size: 14px; font-weight: 700;
+  color: #2B0042;
+  background: #fff;
+}
+
+@media (max-width: 1199.98px) {
+  .mds-vt-cta strong { font-size: 22px; }
+}
+/* tablets & phones: swipeable row */
+@media (max-width: 991.98px) {
+  .mds-vt-grid {
+    display: flex;
+    gap: 16px;
+    margin: 0 calc(var(--bs-gutter-x, 1.5rem) * -0.5);
+    padding: 4px calc(var(--bs-gutter-x, 1.5rem) * 0.5) 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+  .mds-vt-grid::-webkit-scrollbar { display: none; }
+  .mds-vt-card { flex: 0 0 min(64vw, 300px); scroll-snap-align: start; }
+  .mds-vt-card:nth-child(even) { margin-top: 0; }
+}
+.mds-home .mds-vt-cta strong { color: #fff; }
+@media (max-width: 991.98px) {
+  .mds-vt-grid { scroll-padding-inline: calc(var(--bs-gutter-x, 1.5rem) * 0.5); }
+}
+/* homepage blog: same cards as blog.html (css/mds-blog.css) */
+.mds-home-bx { background: transparent; }

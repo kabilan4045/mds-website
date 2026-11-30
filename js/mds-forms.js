@@ -16,6 +16,8 @@
   var WEB3FORMS_ACCESS_KEY = "YOUR_WEB3FORMS_ACCESS_KEY";
   var ENDPOINT = "https://api.web3forms.com/submit";
   var WHATSAPP_URL = "https://wa.me/919080198927";
+  // shared with the chat assistant (js/mds-bot.js) so the key lives in one place
+  window.MDS_WEB3FORMS = { key: WEB3FORMS_ACCESS_KEY, endpoint: ENDPOINT };
 
   var SUCCESS_MESSAGE =
     "Thank you for contacting Manidhi Digital Solutions! We've received your enquiry and will review your requirements. " +

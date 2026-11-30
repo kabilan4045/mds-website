@@ -50,8 +50,11 @@ var THEMEMASCOT = {};
 
 	var windowOn = $(window);
 	// PreLoader Js
+	// keep the MANIDHI® wordmark up long enough for its intro (~1.4s), then fade
+	var preloaderStart = Date.now();
 	windowOn.on('load', function () {
-		$('.preloader').fadeOut(500);
+		var wait = Math.max(0, 1400 - (Date.now() - preloaderStart));
+		setTimeout(function () { $('.preloader').fadeOut(500); }, wait);
 	});
 
 	//Update Header Style and Scroll to Top
